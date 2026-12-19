@@ -214,7 +214,7 @@ def make(out, held, probe):
         limit=525,
     )
     n.sub(552, "What the decision rule protects")
-    stop_note = " A guard interrupted a primary comparison." if s.get("primary_guard_stops") else ""
+    stop_note = " Primary monitoring was interrupted." if s.get("primary_guard_stops") else ""
     n.para(
         573,
         f"The target was at least 10% reduction with a positive lower bound. Mean goodput loss was {pct(ci['goodput_loss']['mean'])} (upper limit {pct(ci['goodput_loss']['hi'])}, tolerance 2%). Cold p95 regression was {pct(ci['cold_regression']['mean'])} (upper limit {pct(ci['cold_regression']['hi'])}, tolerance 5%). The paired results contain {s['new_errors']} new wrong answers and {s['new_stale']} newly stale answers. {overlap} appear in both counts.{stop_note}",

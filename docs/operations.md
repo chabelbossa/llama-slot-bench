@@ -51,6 +51,8 @@ The original engine startup log reported 462.96 MiB mapped model buffer, 24 MiB 
 
 The guard samples RSS and swap roughly every 200 ms plus boundary snapshots. Thermal readings and detection of other engines occur at boundaries, with extra checks in manual service. A sample can miss a transient peak. It is an abort policy, not OS-enforced isolation. Swap is host-wide. The monitored sum excludes other clients, other workloads and a lightweight parent launcher. No OS settings are modified.
 
+If a periodic counter or its log fails, the monitor stops the owned child and records an interruption. An unresolved `guard-state.json` limits context recovery to whole cases finished before the last confirmed sample. A primary scheduling attempt with this marker cannot qualify or be accepted as complete. Keep the marker and the failed attempt. Restore the missing host counter or writable storage, check preflight, then resume in the same directory. Logs damaged by a storage failure can require a new directory. The guard does not change machine settings.
+
 ## Serve and inspect
 
 In one terminal run `.venv/bin/python -m infer serve --backend live --policy native --port 18771`. If occupied, select another free port on both ends. `--port 0` asks the OS to choose a port printed on startup. Use the wrapper port for the client, not the engine's internal port. In a second terminal run the following.

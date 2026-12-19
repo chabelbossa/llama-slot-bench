@@ -63,6 +63,12 @@ def completed(paths, plan, batch):
         if stream and not host:
             raise ValueError("missing guard evidence for recorded rows")
         cut = min((x["t_ns"] for x in host if x.get("stress")), default=2**63)
+        state = root / "guard-state.json"
+        if stream and state.exists():
+            # A monitor failure or unsealed shutdown leaves this marker.
+            # Only complete blocks covered by a durable sample can survive.
+            marker = read(state)
+            cut = min(cut, marker.get("cut_ns", host[-1]["t_ns"]))
         by_key = {}
         for row in stream:
             by_key.setdefault(row["case"]["key"], []).append(row)

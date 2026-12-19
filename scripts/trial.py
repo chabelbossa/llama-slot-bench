@@ -68,6 +68,7 @@ def check(root):
     lock = read("study/release-lock.json")
     if sha(root/"manifest.json") == lock["measured_manifest"]:
         expected["scripts/trial.py"] = lock["release_driver"]
+        expected["infer/engine.py"] = lock["release_engine"]
     if expected != signature():
         raise ValueError("live code changed, create a versioned experiment")
     return data
@@ -83,6 +84,8 @@ def done(root):
     trial = root/info["attempt"]
     if list(root.glob("attempt-*/complete.json")) != [trial/"complete.json"]:
         raise RuntimeError("accepted attempt missing or conflicting completed attempts")
+    if (trial / "guard-state.json").exists():
+        raise RuntimeError("unsealed resource monitor")
     if sha(trial/"arrivals.jsonl") != info["sha"]:
         raise RuntimeError("attempt changed")
     return trial
@@ -96,6 +99,8 @@ def recover_completed(folder, demand, cfg):
     if len(completed) != 1:
         raise RuntimeError("conflicting completed attempts")
     trial = completed[0].parent
+    if (trial / "guard-state.json").exists():
+        raise RuntimeError("unsealed resource monitor")
     info = read(completed[0])
     plan = read(trial / "plan.json")
     expected = {k: demand[k] for k in ("seed", "shape", "trace_sha", "horizon_ns")}

@@ -44,15 +44,18 @@ def audit(root, report=None):
             correct = 0
             for demand in inputs["items"]:
                 chan = indexed[demand["req"]["rid"]]
-                assert chan["status"] == "ok"
                 # Reconstruct the timestamp from client event frames. Do not use first_ns.
-                first = next(
+                first = next((
                     x["recv_ns"]
-                    for x in chan["events"]
+                    for x in chan.get("events", ())
                     if x.get("text")
                     and x.get("ids")
                     and x.get("kind") in ("reasoning", "visible")
-                )
+                ), None)
+                if chan["status"] != "ok" or first is None:
+                    where = f" See {report / 'summary.json'}." if report else ""
+                    reason = chan["status"] if chan["status"] != "ok" else "missing token"
+                    raise ValueError(f"Cannot audit {arm} {chan['rid']}: {reason}.{where}")
                 assert (
                     chan["scheduled_ns"]
                     == get(trial / "complete.json")["target_ns"] + demand["at_ns"]

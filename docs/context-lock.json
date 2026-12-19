@@ -7,7 +7,7 @@
   "original_driver_sha256": "5045b7602e540405c908803e65825cd8592243922038f849a1791018694df78d",
   "phase": "post-development, before context holdout",
   "prior_fields": "Inspect serialized prior field values via same deterministic reader or explicit record, correctness independent of model",
-  "release_note": "The original and resumed driver digests identify the two measured segments. The release driver also handles guard stops before the first row or after the last block. The release hashes cover this driver and the unchanged case generator, context builder, visible input contract and evaluator.",
+  "release_note": "The original and resumed driver digests identify the two measured segments. The release driver also handles guard stops before the first row or after the last block. Unsealed monitoring limits recovery to earlier complete blocks. The release hashes cover this driver and the unchanged case generator, context builder, visible input contract and evaluator.",
   "report": "two-turn cost including both real requests, 3 cold controls on final prompts, correct = validated action and no flag",
   "resumed_driver_sha256": "11f06156d2844e3f4131fea3c099ce7875942ca97cf3ad4cf894bd2f8d5c4303",
   "sha256": {
@@ -15,7 +15,7 @@
     "infer/context.py": "7cd7315f4392b47715b354dc8ab1ee331395c89905d881bc658bb1da4bf5ea2f",
     "infer/verdict.py": "638e61c252520e734e46ae3d436067fba3de3b0ef934b9614c913d44b2787892",
     "infer/visible.py": "413b602d39ec3a198dc186a5f3824b3a54c90a87c6af89e66c8841325774610d",
-    "scripts/contexts.py": "490677b6339ee08acaad590b9e950d89b312ec65b45871ed615224c48715360e"
+    "scripts/contexts.py": "667e47be0d9277a89cddcd50ff50b1c2c66afc23bb8cb5bab10ea5e1f663dacc"
   },
   "utc": "2026-12-16T12:36:38.233+00:00"
 }

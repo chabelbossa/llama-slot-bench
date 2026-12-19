@@ -108,7 +108,7 @@ def primary_stops(root, spec):
                 if (path / "complete.json").exists():
                     continue
                 resource, samples = path / "resource.json", path / "host.jsonl"
-                if (path.parts[-3:] in aborted or
+                if ((path / "guard-state.json").exists() or path.parts[-3:] in aborted or
                         (resource.exists() and read(resource).get("stress")) or
                         (samples.exists() and any(r.get("stress") for r in rows(samples)))):
                     stopped.append(str(path))

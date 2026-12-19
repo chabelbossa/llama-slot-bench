@@ -5,7 +5,6 @@ import asyncio
 from contextlib import asynccontextmanager, suppress
 from dataclasses import dataclass
 from functools import lru_cache
-import json
 import os
 from pathlib import Path
 import shutil
@@ -13,6 +12,7 @@ import socket
 import subprocess
 
 from .core import CTX, HOST, SLOTS, compact, now
+from .evidence import write
 from .host import snapshot, stop_reason
 from .llama import EngineError, Llama
 from scripts.model import MODEL, verify
@@ -71,22 +71,48 @@ class Watch:
         self.path = path
         self.records = []
         self.reason = None
+        self.state = path.with_name("guard-state.json")
+        self.failed = False
+
+    def fail(self, exc):
+        # A broken counter or evidence sink is not evidence of a healthy host.
+        # Stop at the last durable sample. Never substitute a zero reading.
+        if self.failed:
+            return
+        self.failed = True
+        self.reason = self.reason or "monitor_" + type(exc).__name__
+        cut = self.records[-1]["t_ns"] if self.records else 0
+        with suppress(OSError):
+            write(self.state, {"stress": self.reason, "cut_ns": cut, "failed_ns": now()})
 
     def sample(self, pid=None, heat=True):
-        row = snapshot(pid, heat)
-        self.records.append(row)
-        self.reason = self.reason or stop_reason(row, self.base)
-        with self.path.open("ab") as stream:
-            stream.write(compact({**row, "stress": self.reason}) + b"\n")
-        return row
+        if self.failed:
+            self.check()
+        try:
+            row = snapshot(pid, heat)
+            self.reason = self.reason or stop_reason(row, self.base)
+            with self.path.open("ab") as stream:
+                stream.write(compact({**row, "stress": self.reason}) + b"\n")
+            self.records.append(row)
+            return row
+        except Exception as exc:
+            self.fail(exc)
+            raise Pressure("monitoring failed: " + self.reason) from exc
 
     async def guard(self, proc):
-        while proc.poll() is None:
-            self.sample(proc.pid, False)
-            if self.reason:
-                proc.terminate()
+        try:
+            while proc.poll() is None:
+                self.sample(proc.pid, False)
+                if self.reason:
+                    break
+                await asyncio.sleep(0.2)
+            else:
                 return
-            await asyncio.sleep(0.2)
+        except Exception as exc:
+            self.fail(exc)
+        # Only signal the Popen object created by this engine context.
+        with suppress(ProcessLookupError):
+            proc.terminate()
 
     def check(self):
         if self.reason:
@@ -113,6 +139,9 @@ async def engine(directory: Path, settings=Settings(), *, base_swap=None):
     watch.sample()
     watch.check()
     local = Llama(port, settings.cache)
+    # Without a clean close, resumption must not trust work after the last
+    # good sample. Write this before creating the child, even on a full disk.
+    write(watch.state, {"active": True})
     with (directory / "server.log").open("wb") as log:
         # No user-supplied LLAMA_ARG_* or remote credentials are inherited.
         proc = subprocess.Popen([binary, *cmd[1:]], stdout=log, stderr=subprocess.STDOUT,
@@ -150,6 +179,12 @@ async def engine(directory: Path, settings=Settings(), *, base_swap=None):
             finally:
                 with suppress(asyncio.CancelledError):
                     await guard
-                watch.sample()
-                (directory / "resource.json").write_text(json.dumps(watch.stats(), indent=2) + "\n")
-                watch.check()
+                if not watch.failed:
+                    with suppress(Pressure):
+                        watch.sample()
+                try:
+                    write(directory / "resource.json", watch.stats())
+                    if not watch.failed:
+                        watch.state.unlink()
+                finally:
+                    watch.check()
