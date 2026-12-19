@@ -10,9 +10,9 @@ import sys
 from infer.cases import DEV, HELD
 from infer.core import digest, now
 from infer.engine import engine, Pressure
-from infer.evidence import read, write, sha, utc, versions, record
+from infer.evidence import read, write, sha, utc, versions, record, rows
 from infer.host import snapshot, stop_reason
-from infer.measure import one_run
+from infer.measure import evaluate, one_run
 from infer.policy import Config, MODES
 from infer.stats import summarize
 from infer.traffic import trace, validate
@@ -62,7 +62,13 @@ def check(root):
     data = read(root/"manifest.json")
     if sha(root/"manifest.json")!=(root/"manifest.sha256").read_text().strip():
         raise ValueError("manifest hash changed")
-    if data["signature"]!=signature():
+    # The bundled manifest records the driver used for measurement. Check
+    # the public resume driver separately, leaving every other hash intact.
+    expected = dict(data["signature"])
+    lock = read("study/release-lock.json")
+    if sha(root/"manifest.json") == lock["measured_manifest"]:
+        expected["scripts/trial.py"] = lock["release_driver"]
+    if expected != signature():
         raise ValueError("live code changed, create a versioned experiment")
     return data
 
@@ -75,8 +81,48 @@ def done(root):
         return None
     info = read(path)
     trial = root/info["attempt"]
+    if list(root.glob("attempt-*/complete.json")) != [trial/"complete.json"]:
+        raise RuntimeError("accepted attempt missing or conflicting completed attempts")
     if sha(trial/"arrivals.jsonl") != info["sha"]:
         raise RuntimeError("attempt changed")
+    return trial
+
+
+def recover_completed(folder, demand, cfg):
+    """An interrupted commit of the acceptance marker must never repeat a run."""
+    completed = list(folder.glob("attempt-*/complete.json"))
+    if not completed:
+        return None
+    if len(completed) != 1:
+        raise RuntimeError("conflicting completed attempts")
+    trial = completed[0].parent
+    info = read(completed[0])
+    plan = read(trial / "plan.json")
+    expected = {k: demand[k] for k in ("seed", "shape", "trace_sha", "horizon_ns")}
+    expected.update(cfg=cfg, n=len(demand["items"]))
+    if (any(info[k] != val or plan[k] != val for k, val in expected.items())
+            or info["start_utc"] != plan["start_utc"] or info["stress"]):
+        raise RuntimeError("completed attempt disagrees with plan or guard")
+    packets = rows(trial / "received.jsonl")
+    by_id = {row["rid"]: row for row in packets}
+    if len(by_id) != len(packets) or len(packets) != info["n"]:
+        raise RuntimeError("incomplete or duplicate receipts")
+    ordered = [by_id[item["req"]["rid"]] for item in demand["items"]]
+    if any(row["scheduled_ns"] != info["target_ns"] + item["at_ns"]
+           for item, row in zip(demand["items"], ordered)):
+        raise RuntimeError("completed attempt schedule changed")
+    if rows(trial / "arrivals.jsonl") != evaluate(demand["items"], ordered):
+        raise RuntimeError("completed attempt receipts disagree")
+    host = rows(trial / "host.jsonl")
+    if not host or any(r.get("stress") for r in host):
+        raise RuntimeError("missing or unhealthy guard samples")
+    summary = summarize(trial)
+    existing = trial / "metrics.json"
+    if existing.exists() and read(existing) != summary:
+        raise RuntimeError("completed attempt metrics changed")
+    if not existing.exists():
+        write(existing, summary)
+    write(folder / "accepted.json", {"attempt": trial.name, "sha": sha(trial / "arrivals.jsonl")})
     return trial
 
 
@@ -108,6 +154,10 @@ async def run(root, max_trials=None):
         for name, raw in b["order"]:
             folder = output_dir(root,b,name)
             if done(folder):
+                continue
+            recovered = recover_completed(folder, demand, raw)
+            if recovered:
+                record(log, {"utc":utc(), "accepted":str(recovered), "recovered":True})
                 continue
             health = snapshot()
             issue = stop_reason(health,base)

@@ -67,7 +67,7 @@ class Note:
         self.text(
             L,
             807,
-            "ENGINEERING NOTE      •      ONE ARM64 MAC      •      SYNTHETIC TASKS",
+            "ENGINEERING NOTE      •      ONE HOST      •      SYNTHETIC TASKS",
             8,
             MUTED,
             True,
@@ -210,25 +210,26 @@ def make(out, held, probe):
     )
     n.para(
         483,
-        f"The penalty changed {b['changed']} greedy placements. The engine evaluated {bb['prompt_n']:,} prompt tokens versus {aa['prompt_n']:,} ({difference:+.1%}). Preclassified cold requests set p95 in {m['cold_rank']} of {m['ranks']} runs. The policy mainly saved work on requests that shared a booking prefix.",
+        f"The penalty changed {b['changed']} greedy placements. The engine evaluated {bb['prompt_n']:,} prompt tokens versus {aa['prompt_n']:,} ({difference:+.1%}). Preclassified cold requests set p95 in {m['cold_rank']} of {m['ranks']} runs. The role-means table separates branch, sibling and cold requests.",
         limit=525,
     )
     n.sub(552, "What the decision rule protects")
+    stop_note = " A guard interrupted a primary comparison." if s.get("primary_guard_stops") else ""
     n.para(
         573,
-        f"The target was at least 10% reduction with a positive lower bound. Mean goodput loss was {pct(ci['goodput_loss']['mean'])} (upper limit {pct(ci['goodput_loss']['hi'])}, tolerance 2%). Cold p95 regression was {pct(ci['cold_regression']['mean'])} (upper limit {pct(ci['cold_regression']['hi'])}, tolerance 5%). The paired results contain {s['new_errors']} new wrong answers and {s['new_stale']} newly stale answers. {overlap} appear in both counts.",
+        f"The target was at least 10% reduction with a positive lower bound. Mean goodput loss was {pct(ci['goodput_loss']['mean'])} (upper limit {pct(ci['goodput_loss']['hi'])}, tolerance 2%). Cold p95 regression was {pct(ci['cold_regression']['mean'])} (upper limit {pct(ci['cold_regression']['hi'])}, tolerance 5%). The paired results contain {s['new_errors']} new wrong answers and {s['new_stale']} newly stale answers. {overlap} appear in both counts.{stop_note}",
         limit=632,
     )
     worst = min(pairs, key=lambda r: r["reduction"])
     best = max(pairs, key=lambda r: r["reduction"])
     n.para(
         656,
-        f"The strongest trace for the penalty was {best['seed']} ({pct(best['reduction'])}). On {worst['seed']}, p95 went from {worst['A']:.1f} to {worst['B']:.1f} ms ({pct(worst['reduction'])}). A single favorable trace would give a misleading recommendation.",
+        f"The strongest trace for the penalty was {best['seed']} ({pct(best['reduction'])}). On {worst['seed']}, p95 went from {worst['A']:.1f} to {worst['B']:.1f} ms ({pct(worst['reduction'])}). The decision uses all primary pairs.",
         limit=698,
     )
     n.box(L, 716, WIDTH, 58, SAND)
     action = (
-        "Use the tested native configuration for local investigation only. Require a person to check every proposed action. No booking changes are authorized."
+        "Keep this service in supervised local use only. Require a person to check every proposed action. No booking changes are authorized."
         if s["result"] != "PASS"
         else "Recheck every required action before deployment. Passing a timing gate alone cannot authorize automatic booking changes."
     )
@@ -310,7 +311,7 @@ def make(out, held, probe):
     n.head(3, "03   /   Controls and limits", "Where the intervention can matter")
     n.para(
         116,
-        "Scheduling used one CPU-only Qwen2.5-0.5B-Instruct Q4_K_M model on llama-server 1.1.0 (171527522), four threads, two 1,024-token slots, 12 reserved decode positions and continuous batching. KV storage was 24 MiB. For each trial, a fresh process received a fixed warmup and both slots were erased.",
+        "Scheduling used one CPU-only Qwen2.5-0.5B-Instruct Q4_K_M model on llama-server (171527522), four threads, two 1,024-token slots, 12 reserved decode positions and continuous batching. KV storage was 24 MiB. For each trial, a fresh process received a fixed warmup and both slots were erased.",
         limit=161,
     )
     n.sub(191, "Offered load and p95, two matched runs per row")
@@ -352,7 +353,7 @@ def make(out, held, probe):
     flag = next(x for x in rr if x["label"] == "difference81")
     n.para(
         441,
-        f"A controlled pair shared 80 of {flag['n']} input tokens. The second request reused {flag['timings']['cache_n']} and evaluated {flag['timings']['prompt_n']}. An early rewrite invalidated later matches. After overwriting a longer slot, median return TTFT was {probe0['back']:.0f} ms without extra RAM and {probe24['back']:.0f} ms with 24 MiB. A surviving copy removes the opportunity to help.",
+        f"A controlled pair shared 80 of {flag['n']} input tokens. The second request reused {flag['timings']['cache_n']} and evaluated {flag['timings']['prompt_n']}. The reset probe also tests a rewritten prefix. After overwriting a longer slot, median return TTFT was {probe0['back']:.0f} ms without extra RAM and {probe24['back']:.0f} ms with 24 MiB. A surviving copy removes the opportunity to help.",
         limit=492,
     )
     n.para(

@@ -9,6 +9,8 @@ import shutil
 import subprocess
 import sys
 
+from infer.context_report import context_rows
+from infer.core import compact
 from infer.engine import check_engine
 from infer.evidence import read, record, sha, utc, write
 from infer.traffic import validate
@@ -39,6 +41,7 @@ def claim(root, retune):
     options = {
         "mode": "retune" if retune else "frozen",
         "original": sha("study/manifest.json"),
+        "driver_lock": sha("study/release-lock.json"),
     }
     marker = root / "reproduction.json"
     if not marker.exists():
@@ -59,11 +62,31 @@ def segment(root, name, *args):
     return folder
 
 
+def calibration_inputs(root, dev):
+    """Expose only a complete set of retained blocks to development calibration."""
+    merged = root / "dev-merged"
+    merged.mkdir(exist_ok=True)
+    target = merged / "contexts.jsonl"
+    contents = b"".join(compact(row) + b"\n" for row in context_rows(dev))
+    if not contents:
+        raise ValueError("empty calibration data")
+    if target.exists():
+        if target.read_bytes() != contents:
+            raise ValueError("calibration inputs differ from retained blocks")
+    else:
+        tmp = target.with_suffix(".partial")
+        tmp.write_bytes(contents)
+        tmp.replace(target)
+    return merged
+
+
 def verify_inputs(plan):
     lock = read("docs/context-lock.json")
     for path, expected in lock["sha256"].items():
         if sha(path) != expected:
             raise RuntimeError("context source changed: " + path)
+    if read("study/release-lock.json")["measured_manifest"] != sha("study/manifest.json"):
+        raise RuntimeError("measured manifest changed")
     if plan["note"]["design_sha"] != sha("scripts/design.py"):
         raise RuntimeError("design source changed")
     if plan["note"]["arms"] != read("fixtures/profiles.json"):
@@ -121,14 +144,7 @@ def main():
         probe = probes[-1]
     if args.retune:
         dev = segment(root, "dev", "--split", "dev", "--base", "201", "--groups", "1")
-        # Multiple attempts need only their complete blocks in the calibration file.
-        from infer.context_report import context_rows
-
-        merged = root / "dev-merged"
-        if not (merged / "contexts.jsonl").exists():
-            merged.mkdir(exist_ok=True)
-            for row in context_rows(dev):
-                record(merged / "contexts.jsonl", row)
+        merged = calibration_inputs(root, dev)
         if not (root / "calibration.json").exists():
             launch(root, "scripts.calibrate", merged, probe, root / "calibration.json")
     held = segment(

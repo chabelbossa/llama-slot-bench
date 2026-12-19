@@ -94,7 +94,28 @@ def assert_alignment(root, data, b, cfg):
             assert not x["verdict"]["ok"]
 
 
-def guard(pairs, criteria):
+def primary_stops(root, spec):
+    """Count only guard stops inside an attempt of one of the two primary arms."""
+    journal = root / "journal.jsonl"
+    aborted = {Path(r["interrupted"]).parts[-3:] for r in rows(journal)
+               if "interrupted" in r and r.get("reason") == "Pressure"} if journal.exists() else set()
+    stopped = []
+    for block in spec["plans"]:
+        if not block.get("primary"):
+            continue
+        for arm in (spec["note"]["baseline"], "protect"):
+            for path in sorted(output_dir(root, block, arm).glob("attempt-*")):
+                if (path / "complete.json").exists():
+                    continue
+                resource, samples = path / "resource.json", path / "host.jsonl"
+                if (path.parts[-3:] in aborted or
+                        (resource.exists() and read(resource).get("stress")) or
+                        (samples.exists() and any(r.get("stress") for r in rows(samples)))):
+                    stopped.append(str(path))
+    return stopped
+
+
+def guard(pairs, criteria, stopped=()):
     ci = {
         k: interval([p[k] for p in pairs])
         for k in ("reduction", "cold_regression", "goodput_loss", "miss_delta")
@@ -112,7 +133,7 @@ def guard(pairs, criteria):
         and ci["reduction"]["half"] <= criteria["half_width"],
         "no_new_errors": not new_errors,
         "no_new_stale": not new_stale,
-        "complete_healthy": bad == missing == 0,
+        "complete_healthy": bad == missing == 0 and not stopped,
         "risk": ceiling < criteria["max_bad_block_upper"],
     }
     for key, limit in [
@@ -136,7 +157,7 @@ def guard(pairs, criteria):
         "result": "PASS"
         if not failures
         else "FAIL"
-        if new_errors or new_stale or bad or missing
+        if new_errors or new_stale or bad or missing or stopped
         else "NOT ESTABLISHED",
     }
 
@@ -291,7 +312,10 @@ def analyse(root: Path, contexts: Path, out: Path):
     write(out / "primary-pairs.json", primary)
     summary = [aggregate(v) for v in matched.values()]
     table(out / "matched-loads.csv", summary)
-    estimates = guard(primary, lock["criteria"])
+    stopped = primary_stops(root, spec)
+    estimates = guard(primary, lock["criteria"], stopped)
+    if stopped:
+        estimates["primary_guard_stops"] = stopped
     estimates.update(
         baseline=base,
         counts=dict(order_summary),
