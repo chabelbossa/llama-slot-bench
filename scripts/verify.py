@@ -132,7 +132,11 @@ def verify(study, results, show=None):
         "unexpected comparison",
     )
     compare = index(read(results / "primary-pairs.json"), lambda r: r["seed"])
-    require(len(compare) == len(blocks), "pair count")
+    with (results / "primary-pairs.csv").open(encoding="utf-8", newline="") as f:
+        published = index(csv.DictReader(f), lambda r: int(r["seed"]))
+    require(
+        len(compare) == len(blocks) and published.keys() == compare.keys(), "pair count"
+    )
     with (study / "receipts.jsonl").open(encoding="utf-8") as f:
         receipts = index(map(json.loads, f), lambda r: (r["seed"], r["arm"], r["rid"]))
     with (results / "tail-ranks.csv").open(encoding="utf-8") as f:
@@ -186,7 +190,9 @@ def verify(study, results, show=None):
             rank = ranks[seed, arm]
             require(
                 rid == rank["rid"]
-                and ns / 1e6 == pair[letter] == float(rank["scheduled_ms"]),
+                and ns / 1e6 == pair[letter] == float(rank["scheduled_ms"])
+                and ns / 1e6 == float(published[seed][letter])
+                and str(items[rid]["cold"]) == rank["cold"],
                 f"{seed} {arm} p95 mismatch",
             )
             cold += int(items[rid]["cold"])
@@ -213,7 +219,13 @@ def verify(study, results, show=None):
         )
         stale_count += len(newly_stale)
         regressions += len(errors)
-        gains.append(1 - p95["protect"] / p95["native"])
+        gain = 1 - p95["protect"] / p95["native"]
+        for record in (pair, published[seed]):
+            require(
+                isclose(gain, float(record["reduction"]), rel_tol=0, abs_tol=1e-12),
+                f"{seed} reduction mismatch",
+            )
+        gains.append(gain)
     require(not receipts and not compare, "unexpected observations")
     require(show is None or found, "unknown primary request")
     stats = paired_interval(gains, criteria)
@@ -235,6 +247,11 @@ def verify(study, results, show=None):
         "mechanism or regression mismatch",
     )
     require(stale_count == summary["new_stale"], "stale count")
+    if (
+        regressions > criteria["new_error_max"]
+        or stale_count > criteria["new_stale_max"]
+    ):
+        require(summary["result"] == "FAIL", "decision contradicts action veto")
     for arm in ARMS:
         require(
             prefill[arm] == info["arms"][arm]["prompt_n"]

@@ -4,6 +4,7 @@ from contextlib import redirect_stdout
 import io
 import json
 from pathlib import Path
+from shutil import copytree
 import tempfile
 import unittest
 
@@ -67,6 +68,23 @@ class ReleaseTest(unittest.TestCase):
                 self.assertRaisesRegex(ValueError, expected),
             ):
                 measure(case, {**row, **patch})
+
+    def test_altered_headline_is_rejected(self):
+        with tempfile.TemporaryDirectory() as base:
+            results = copytree("results", Path(base) / "results")
+            table = results / "primary-pairs.json"
+            pairs = read(table)
+            actual = pairs[0]["reduction"]
+            pairs[0]["reduction"] = 0.99
+            table.write_text(json.dumps(pairs))
+            with self.assertRaisesRegex(ValueError, "40101 reduction mismatch"):
+                verify(Path("study"), results)
+            pairs[0]["reduction"] = actual
+            table.write_text(json.dumps(pairs))
+            report = results / "summary.json"
+            report.write_text(json.dumps({**read(report), "result": "PASS"}))
+            with self.assertRaisesRegex(ValueError, "decision contradicts action veto"):
+                verify(Path("study"), results)
 
     def test_paired_estimate(self):
         self.assertEqual(percentile(range(1, 21), 0.95), 19)

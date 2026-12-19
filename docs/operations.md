@@ -62,6 +62,8 @@ In one terminal run `.venv/bin/python -m infer serve --backend live --policy nat
 
 A successful transport prints `ok`. Confirm that `slot_request` is -1 in native mode, that the actual slot is 0 or 1, that the prompt fits and that `cache_n + prompt_n` equals `build.n`. The default fictional target is `A Thu R5`. Any other text is a semantic failure. A correct proposal on this example does not remove the human check. Inspect the terminal status even when text has streamed.
 
+The short methods treat a turn beginning with `Reference ` as neutral padding. A long final turn with that prefix can be omitted. Keep edits on their own turns and use `full` for manual free-form examples.
+
 For a typed client on the same port use the following from the project root.
 
 ```python
@@ -108,6 +110,6 @@ The original [recovery drill](../scripts/recover.py) killed only its own deliber
 1. Stop admitting new experimental traffic. Let ongoing requests finish or record cancellations. Stop that wrapper with Ctrl+C. Preserve its logs and expected actions.
 2. Start `.venv/bin/python -m infer serve --backend live --policy native --port 18771`. Use `--method full` on the client. This restores automatic native slot selection, cached prefixes, common limits and zero additional RAM cache. It cannot resolve the model's semantic failures.
 3. Run the fresh-ID check above. If the engine is unavailable or host pressure persists, use `.venv/bin/python -m infer serve --backend replay --port 18771` and `.venv/bin/python -m infer ask --fixture 1 --port 18771`. Label the result as recorded replay.
-4. A new full experiment starts with `./reproduce runs/repro-01`. Reuse the exact command and mode to resume. Completed stages are skipped. Accepted scheduling attempts are checked against their recorded receipt hashes. Incomplete context sets retain complete blocks and redo the partial case. Never edit original logs to turn a failure into a completion. A changed source hash requires a separate version of the study.
+4. A new full experiment starts with `./reproduce runs/repro-01`. Reuse the exact command and mode to resume. Completed stages are skipped. Accepted scheduling attempts are checked against their recorded receipt hashes. Incomplete context sets retain complete blocks and redo the partial case. Never edit original logs to turn a failure into a completion. An empty context segment contributes no rows. If the final block was recorded before a teardown guard fired, the next run validates method order and seals those blocks without launching another context engine. A changed measured core requires a separate version of the study.
 
 The measured setup and tests are local. Production availability, distributed correctness, security in a hostile environment and capacity beyond the measured two slots remain outside the evidence.

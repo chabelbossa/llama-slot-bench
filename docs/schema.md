@@ -10,6 +10,8 @@ All protocol examples are synthetic. One client writes one JSON object and newli
 
 For benchmark use send `{"rid":"demo","session":"case-a","ids":[151644,8948,198],"limit":12}` with a **complete** rendered token array. These three IDs illustrate the schema only. A runnable payload is `fixtures/booking.json[0].request`. Supported methods are full, summary, recent, ledger and flat. A live text request renders on the server before enqueue. The scheduling test bypasses rendering by design. Request and session IDs are 1 to 64 safe ASCII characters. Session is an affinity hint. Every turn history is self-contained. No previous client's text is appended. No client can pick a slot, inject an answer, declare age or send a future arrival time.
 
+Short methods reserve the literal prefix `Reference ` (with a trailing space) for generated neutral notes. When such a final turn exceeds the input allowance, the builder can omit it and report `neutral_omitted`. Never put a correction inside a reference note. Use `full` for free-form manual input.
+
 The 32 KiB input bound, 32 text turns, 1,024 positions per slot and 12-token decode ceiling are independent. The benchmark always reserves 12. No context shift. Repeated request IDs are rejected while active and across the last 4,096 retained terminal IDs in a running service. This is not a durable idempotency store. There is no automatic retry on an ambiguous disconnect.
 
 | Frame or record | Contract |

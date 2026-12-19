@@ -21,6 +21,10 @@ def context_rows(root):
     sources = manifest.get("sources") or [{"directory": str(root), "kept_cases": manifest["cases"]}]
     for data in sources:
         path = Path(data["directory"]) / "contexts.jsonl"
+        # A startup guard can stop a segment before its first row is written.
+        if (data["kept_cases"] == 0 and data.get("excluded_rows") == 0
+                and "sha" in data and data["sha"] is None and not path.exists()):
+            continue
         if data.get("sha") and sha(path) != data["sha"]:
             raise RuntimeError("source changed")
         values.extend(rows(path)[:data["kept_cases"]*8])

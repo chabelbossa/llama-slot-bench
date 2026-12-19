@@ -58,7 +58,10 @@ def completed(paths, plan, batch):
         if read(root / "plan.json") != plan:
             raise ValueError("resume plan changed")
         stream = rows(root / "contexts.jsonl") if (root / "contexts.jsonl").exists() else []
-        host = rows(root / "host.jsonl")
+        # No completed work can be retained from a segment that never started.
+        host = rows(root / "host.jsonl") if stream else []
+        if stream and not host:
+            raise ValueError("missing guard evidence for recorded rows")
         cut = min((x["t_ns"] for x in host if x.get("stress")), default=2**63)
         by_key = {}
         for row in stream:
@@ -91,18 +94,24 @@ async def compare(out, split, base, groups, resume=()):
     write(out/"plan.json", plan)
     kept, counts = completed(resume,plan,batch)
     write(out/"resume.json",counts)
-    if len(kept) >= len(batch):
-        raise ValueError("already complete")
+    if not batch:
+        raise ValueError("empty context plan")
+    # A teardown guard may fire after the last complete matched block. Check
+    # its order before sealing that data, without launching another engine.
+    for data in kept:
+        if [row["method"] for row in data] != rng.sample(methods, len(methods)):
+            raise ValueError("method order differs")
+    if len(kept) == len(batch):
+        write(out / "complete.json", {"sources": counts, "utc": utc(),
+              "seconds": (now() - start) / 1e9, "cases": len(batch),
+              "rows": len(batch) * len(methods)})
+        return
     async with engine(out) as (server, watch, proc):
         props = await server.api("/props")
         write(out / "meta.json", {"template": props["chat_template"], "bos_added": False,
                                    "template_sha": digest(props["chat_template"])})
-        for k, case in enumerate(batch):
+        for k, case in enumerate(batch[len(kept):], start=len(kept)):
             order = rng.sample(methods, len(methods))
-            if k < len(kept):
-                if [x["method"] for x in kept[k]] != order:
-                    raise ValueError("method order differs")
-                continue
             for spec in order:
                 await server.erase()
                 cold = spec.startswith("cold")
