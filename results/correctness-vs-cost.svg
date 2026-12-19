@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="680" viewBox="0 0 1140 680" role="img" aria-labelledby="title desc">
+<title id="title">Correct actions and end-to-end work</title><desc id="desc">One point per context method. Each case includes its prior turn, the correction and both model calls.</desc>
+<style>text{font-family:Arial,Helvetica,sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect width="100%" height="100%" fill="white"/>
+<text x="46.00" y="44.00" font-size="15" font-weight="700" text-anchor="start" fill="#007660">LOCAL INFERENCE     /     MEASURED ON ONE CPU</text>
+<text x="46.00" y="93.00" font-size="31" font-weight="700" text-anchor="start" fill="#102d40">Correct actions and end-to-end work</text>
+<text x="46.00" y="128.00" font-size="18" font-weight="400" text-anchor="start" fill="#496170">One point per context method. Each case includes its prior turn, the correction and both model calls.</text>
+<text x="95.00" y="196.00" font-size="17" font-weight="700" text-anchor="start" fill="#102d40">Correct final actions (%)</text>
+<line x1="95" y1="528.0" x2="626" y2="528.0" stroke="#496170" stroke-width="1"/>
+<text x="81.00" y="533.00" font-size="15" font-weight="400" text-anchor="end" fill="#496170">0</text>
+<line x1="95" y1="452.5" x2="626" y2="452.5" stroke="#d9e2e5" stroke-width="1"/>
+<text x="81.00" y="457.50" font-size="15" font-weight="400" text-anchor="end" fill="#496170">25</text>
+<line x1="95" y1="377.0" x2="626" y2="377.0" stroke="#d9e2e5" stroke-width="1"/>
+<text x="81.00" y="382.00" font-size="15" font-weight="400" text-anchor="end" fill="#496170">50</text>
+<line x1="95" y1="301.5" x2="626" y2="301.5" stroke="#d9e2e5" stroke-width="1"/>
+<text x="81.00" y="306.50" font-size="15" font-weight="400" text-anchor="end" fill="#496170">75</text>
+<line x1="95" y1="226.0" x2="626" y2="226.0" stroke="#d9e2e5" stroke-width="1"/>
+<text x="81.00" y="231.00" font-size="15" font-weight="400" text-anchor="end" fill="#496170">100</text>
+<text x="95.00" y="553.00" font-size="15" font-weight="400" text-anchor="middle" fill="#496170">0.40</text>
+<text x="201.20" y="553.00" font-size="15" font-weight="400" text-anchor="middle" fill="#496170">0.45</text>
+<text x="307.40" y="553.00" font-size="15" font-weight="400" text-anchor="middle" fill="#496170">0.50</text>
+<text x="413.60" y="553.00" font-size="15" font-weight="400" text-anchor="middle" fill="#496170">0.55</text>
+<text x="519.80" y="553.00" font-size="15" font-weight="400" text-anchor="middle" fill="#496170">0.60</text>
+<text x="626.00" y="553.00" font-size="15" font-weight="400" text-anchor="middle" fill="#496170">0.65</text>
+<text x="353.00" y="590.00" font-size="17" font-weight="700" text-anchor="middle" fill="#102d40">Service seconds per attempted case</text>
+<rect x="670" y="172" width="427" height="399" fill="#f2f6f5" rx="2"/>
+<text x="694.00" y="208.00" font-size="16" font-weight="700" text-anchor="start" fill="#496170">Context</text>
+<text x="944.00" y="208.00" font-size="16" font-weight="700" text-anchor="end" fill="#496170">Correct</text>
+<text x="1075.00" y="208.00" font-size="16" font-weight="700" text-anchor="end" fill="#496170">s / case</text>
+<circle cx="471.22075700000005" cy="515.4166666666666" r="9" fill="#102d40" stroke="white" stroke-width="2"/>
+<circle cx="700" cy="242" r="8" fill="#102d40" stroke="white" stroke-width="2"/>
+<text x="719.00" y="248.00" font-size="16" font-weight="400" text-anchor="start" fill="#173347">Full history</text>
+<text x="944.00" y="248.00" font-size="17" font-weight="700" text-anchor="end" fill="#173347">2/48</text>
+<text x="1075.00" y="248.00" font-size="17" font-weight="400" text-anchor="end" fill="#173347">0.577</text>
+<circle cx="258.835731731" cy="502.8333333333333" r="9" fill="#21599d" stroke="white" stroke-width="2"/>
+<circle cx="700" cy="295" r="8" fill="#21599d" stroke="white" stroke-width="2"/>
+<text x="719.00" y="301.00" font-size="16" font-weight="400" text-anchor="start" fill="#173347">Running summary</text>
+<text x="944.00" y="301.00" font-size="17" font-weight="700" text-anchor="end" fill="#173347">4/48</text>
+<text x="1075.00" y="301.00" font-size="17" font-weight="400" text-anchor="end" fill="#173347">0.477</text>
+<circle cx="324.6720397535" cy="490.25" r="9" fill="#71458d" stroke="white" stroke-width="2"/>
+<circle cx="700" cy="348" r="8" fill="#71458d" stroke="white" stroke-width="2"/>
+<text x="719.00" y="354.00" font-size="16" font-weight="400" text-anchor="start" fill="#173347">Recent turns</text>
+<text x="944.00" y="354.00" font-size="17" font-weight="700" text-anchor="end" fill="#173347">6/48</text>
+<text x="1075.00" y="354.00" font-size="17" font-weight="400" text-anchor="end" fill="#173347">0.508</text>
+<circle cx="341.2486225677501" cy="483.9583333333333" r="9" fill="#a75a15" stroke="white" stroke-width="2"/>
+<circle cx="700" cy="401" r="8" fill="#a75a15" stroke="white" stroke-width="2"/>
+<text x="719.00" y="407.00" font-size="16" font-weight="400" text-anchor="start" fill="#173347">Flat record</text>
+<text x="944.00" y="407.00" font-size="17" font-weight="700" text-anchor="end" fill="#173347">7/48</text>
+<text x="1075.00" y="407.00" font-size="17" font-weight="400" text-anchor="end" fill="#173347">0.516</text>
+<circle cx="387.89039042449997" cy="395.875" r="9" fill="#007660" stroke="white" stroke-width="2"/>
+<circle cx="700" cy="454" r="8" fill="#007660" stroke="white" stroke-width="2"/>
+<text x="719.00" y="460.00" font-size="16" font-weight="700" text-anchor="start" fill="#173347">Versioned ledger</text>
+<text x="944.00" y="460.00" font-size="17" font-weight="700" text-anchor="end" fill="#173347">21/48</text>
+<text x="1075.00" y="460.00" font-size="17" font-weight="400" text-anchor="end" fill="#173347">0.538</text>
+<line x1="692" y1="486" x2="1076" y2="486" stroke="#d9e2e5" stroke-width="1"/>
+<text x="693.00" y="520.00" font-size="16" font-weight="400" text-anchor="start" fill="#496170">Each short method has the same 32-token</text>
+<text x="693.00" y="545.00" font-size="16" font-weight="400" text-anchor="start" fill="#496170">allowance above template and question.</text>
+<line x1="46" y1="623" x2="1094" y2="623" stroke="#d9e2e5" stroke-width="1"/>
+<text x="46.00" y="655.00" font-size="15" font-weight="400" text-anchor="start" fill="#496170">No model training. The separate single-call cold controls are excluded here. Read the timing differences descriptively.</text>
+</svg>

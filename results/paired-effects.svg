@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="757" viewBox="0 0 1140 757" role="img" aria-labelledby="title desc">
+<title id="title">Paired p95 reduction against native</title><desc id="desc">Each row is one independent trace. Positive values mean faster first-token delivery with the penalty.</desc>
+<style>text{font-family:Arial,Helvetica,sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect width="100%" height="100%" fill="white"/>
+<text x="46.00" y="44.00" font-size="15" font-weight="700" text-anchor="start" fill="#007660">LOCAL INFERENCE     /     MEASURED ON ONE CPU</text>
+<text x="46.00" y="93.00" font-size="31" font-weight="700" text-anchor="start" fill="#102d40">Paired p95 reduction against native</text>
+<text x="46.00" y="128.00" font-size="18" font-weight="400" text-anchor="start" fill="#496170">Each row is one independent trace. Positive values mean faster first-token delivery with the penalty.</text>
+<line x1="238.0" y1="187" x2="238.0" y2="618" stroke="#d9e2e5" stroke-width="1.2"/>
+<text x="238.00" y="174.00" font-size="15" font-weight="400" text-anchor="middle" fill="#496170">-20%</text>
+<line x1="413.0" y1="187" x2="413.0" y2="618" stroke="#d9e2e5" stroke-width="1.2"/>
+<text x="413.00" y="174.00" font-size="15" font-weight="400" text-anchor="middle" fill="#496170">-10%</text>
+<line x1="588.0" y1="187" x2="588.0" y2="618" stroke="#173347" stroke-width="1.2"/>
+<text x="588.00" y="174.00" font-size="15" font-weight="400" text-anchor="middle" fill="#496170">0%</text>
+<line x1="763.0" y1="187" x2="763.0" y2="618" stroke="#d9e2e5" stroke-width="1.2"/>
+<text x="763.00" y="174.00" font-size="15" font-weight="400" text-anchor="middle" fill="#496170">10%</text>
+<line x1="938.0" y1="187" x2="938.0" y2="618" stroke="#d9e2e5" stroke-width="1.2"/>
+<text x="938.00" y="174.00" font-size="15" font-weight="400" text-anchor="middle" fill="#496170">20%</text>
+<text x="48.00" y="173.00" font-size="14" font-weight="700" text-anchor="start" fill="#496170">SEED / ORDER</text>
+<line x1="763.0" y1="187" x2="763.0" y2="618" stroke="#007660" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="48.00" y="211.00" font-size="16" font-weight="400" text-anchor="start" fill="#173347">40101   AB</text>
+<line x1="588.0" y1="205" x2="754.287534581741" y2="205" stroke="#007660" stroke-width="4"/>
+<circle cx="754.287534581741" cy="205" r="6" fill="#007660" stroke="white" stroke-width="2"/>
+<text x="1090.00" y="210.00" font-size="16" font-weight="700" text-anchor="end" fill="#007660">+9.5%</text>
+<text x="48.00" y="241.00" font-size="16" font-weight="400" text-anchor="start" fill="#173347">40102   BA</text>
+<line x1="588.0" y1="235" x2="598.1048506450477" y2="235" stroke="#007660" stroke-width="4"/>
+<circle cx="598.1048506450477" cy="235" r="6" fill="#007660" stroke="white" stroke-width="2"/>
+<text x="1090.00" y="240.00" font-size="16" font-weight="700" text-anchor="end" fill="#007660">+0.6%</text>
+<text x="48.00" y="271.00" font-size="16" font-weight="400" text-anchor="start" fill="#173347">40103   BA</text>
+<line x1="588.0" y1="265" x2="683.1980485795989" y2="265" stroke="#007660" stroke-width="4"/>
+<circle cx="683.1980485795989" cy="265" r="6" fill="#007660" stroke="white" stroke-width="2"/>
+<text x="1090.00" y="270.00" font-size="16" font-weight="700" text-anchor="end" fill="#007660">+5.4%</text>
+<text x="48.00" y="301.00" font-size="16" font-weight="400" text-anchor="start" fill="#173347">40104   AB</text>
+<line x1="588.0" y1="295" x2="536.87898860819" y2="295" stroke="#b63f25" stroke-width="4"/>
+<circle cx="536.87898860819" cy="295" r="6" fill="#b63f25" stroke="white" stroke-width="2"/>
+<text x="1090.00" y="300.00" font-size="16" font-weight="700" text-anchor="end" fill="#b63f25">-2.9%</text>
+<text x="48.00" y="331.00" font-size="16" font-weight="400" text-anchor="start" fill="#173347">40105   AB</text>
+<line x1="588.0" y1="325" x2="593.5496086571907" y2="325" stroke="#007660" stroke-width="4"/>
+<circle cx="593.5496086571907" cy="325" r="6" fill="#007660" stroke="white" stroke-width="2"/>
+<text x="1090.00" y="330.00" font-size="16" font-weight="700" text-anchor="end" fill="#007660">+0.3%</text>
+<text x="48.00" y="361.00" font-size="16" font-weight="400" text-anchor="start" fill="#173347">40106   AB</text>
+<line x1="588.0" y1="355" x2="518.040483748913" y2="355" stroke="#b63f25" stroke-width="4"/>
+<circle cx="518.040483748913" cy="355" r="6" fill="#b63f25" stroke="white" stroke-width="2"/>
+<text x="1090.00" y="360.00" font-size="16" font-weight="700" text-anchor="end" fill="#b63f25">-4.0%</text>
+<text x="48.00" y="391.00" font-size="16" font-weight="400" text-anchor="start" fill="#173347">40107   BA</text>
+<line x1="588.0" y1="385" x2="521.1687041264494" y2="385" stroke="#b63f25" stroke-width="4"/>
+<circle cx="521.1687041264494" cy="385" r="6" fill="#b63f25" stroke="white" stroke-width="2"/>
+<text x="1090.00" y="390.00" font-size="16" font-weight="700" text-anchor="end" fill="#b63f25">-3.8%</text>
+<text x="48.00" y="421.00" font-size="16" font-weight="400" text-anchor="start" fill="#173347">40108   BA</text>
+<line x1="588.0" y1="415" x2="549.0569462098799" y2="415" stroke="#b63f25" stroke-width="4"/>
+<circle cx="549.0569462098799" cy="415" r="6" fill="#b63f25" stroke="white" stroke-width="2"/>
+<text x="1090.00" y="420.00" font-size="16" font-weight="700" text-anchor="end" fill="#b63f25">-2.2%</text>
+<text x="48.00" y="451.00" font-size="16" font-weight="400" text-anchor="start" fill="#173347">40109   BA</text>
+<line x1="588.0" y1="445" x2="394.52115180075987" y2="445" stroke="#b63f25" stroke-width="4"/>
+<circle cx="394.52115180075987" cy="445" r="6" fill="#b63f25" stroke="white" stroke-width="2"/>
+<text x="1090.00" y="450.00" font-size="16" font-weight="700" text-anchor="end" fill="#b63f25">-11.1%</text>
+<text x="48.00" y="481.00" font-size="16" font-weight="400" text-anchor="start" fill="#173347">40110   AB</text>
+<line x1="588.0" y1="475" x2="614.5873460386391" y2="475" stroke="#007660" stroke-width="4"/>
+<circle cx="614.5873460386391" cy="475" r="6" fill="#007660" stroke="white" stroke-width="2"/>
+<text x="1090.00" y="480.00" font-size="16" font-weight="700" text-anchor="end" fill="#007660">+1.5%</text>
+<text x="48.00" y="511.00" font-size="16" font-weight="400" text-anchor="start" fill="#173347">40111   AB</text>
+<line x1="588.0" y1="505" x2="306.2912844307558" y2="505" stroke="#b63f25" stroke-width="4"/>
+<circle cx="306.2912844307558" cy="505" r="6" fill="#b63f25" stroke="white" stroke-width="2"/>
+<text x="1090.00" y="510.00" font-size="16" font-weight="700" text-anchor="end" fill="#b63f25">-16.1%</text>
+<text x="48.00" y="541.00" font-size="16" font-weight="400" text-anchor="start" fill="#173347">40112   BA</text>
+<line x1="588.0" y1="535" x2="729.1545254837839" y2="535" stroke="#007660" stroke-width="4"/>
+<circle cx="729.1545254837839" cy="535" r="6" fill="#007660" stroke="white" stroke-width="2"/>
+<text x="1090.00" y="540.00" font-size="16" font-weight="700" text-anchor="end" fill="#007660">+8.1%</text>
+<text x="48.00" y="571.00" font-size="16" font-weight="400" text-anchor="start" fill="#173347">40113   BA</text>
+<line x1="588.0" y1="565" x2="558.8497108039743" y2="565" stroke="#b63f25" stroke-width="4"/>
+<circle cx="558.8497108039743" cy="565" r="6" fill="#b63f25" stroke="white" stroke-width="2"/>
+<text x="1090.00" y="570.00" font-size="16" font-weight="700" text-anchor="end" fill="#b63f25">-1.7%</text>
+<text x="48.00" y="601.00" font-size="16" font-weight="400" text-anchor="start" fill="#173347">40114   AB</text>
+<line x1="588.0" y1="595" x2="307.6369686385916" y2="595" stroke="#b63f25" stroke-width="4"/>
+<circle cx="307.6369686385916" cy="595" r="6" fill="#b63f25" stroke="white" stroke-width="2"/>
+<text x="1090.00" y="600.00" font-size="16" font-weight="700" text-anchor="end" fill="#b63f25">-16.0%</text>
+<text x="48.00" y="652.00" font-size="16" font-weight="700" text-anchor="start" fill="#102d40">Mean / 95% CI</text>
+<line x1="476.9489073319403" y1="647" x2="613.4831691843386" y2="647" stroke="#102d40" stroke-width="4"/>
+<circle cx="547.5232965966796" cy="647" r="8" fill="#102d40" stroke="white" stroke-width="2"/>
+<text x="1090.00" y="652.00" font-size="16" font-weight="700" text-anchor="end" fill="#102d40">-2.31%</text>
+<line x1="46" y1="700" x2="1094" y2="700" stroke="#d9e2e5" stroke-width="1"/>
+<text x="46.00" y="732.00" font-size="15" font-weight="400" text-anchor="start" fill="#496170">A = Native. B = penalty. Dashed rule = +10% target. 95% paired bootstrap interval [-6.35%, +1.46%].</text>
+</svg>

@@ -1,0 +1,6 @@
+seed,role,rid,sha,expected,baseline,proposal,base_cache,proposal_cache,base_flags,proposal_flags
+40101,sibling,r40101.3,d9ec623d178111d94e41b09e381f7b34dc6672f337b1e6e6fa657b33ca9893ab,B Wed R4,B Tue R4,B Wed R4,49,106,"[""incorrect_action"",""stale""]",[]
+40104,sibling,r40104.7,7f14c934cd5877dca98e064c72deeecbf74cd3cbccaa2117704bc87363c3adb4,A Thu R1,A Thu R1,A Tue R2,49,101,[],"[""incorrect_action"",""stale""]"
+40104,branch,r40104.14,2053ebfb3d4612afbb5734d25cceb244a5cd160d2f4777ba001e1c335f7a9d3e,B Fri R8,B Fri R8,B Fri R4,66,49,[],"[""incorrect_action"",""stale""]"
+40107,sibling,r40107.3,bc541af0d675acb7446e5092030821a8a4b1d3cad7763b782a03ba1da9e51c4d,A Mon R7,A Mon R7,A Wed R7,49,105,[],"[""incorrect_action"",""stale""]"
+40108,sibling,r40108.11,9d2089882ebea2623ed7ba0aba21c940c90a23c555a48aa1dfd250c32e8fac84,B Tue R2,B Thu R2,B Thu R1,49,109,"[""incorrect_action"",""stale""]","[""incorrect_action"",""stale""]"

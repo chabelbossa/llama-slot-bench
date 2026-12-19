@@ -1,0 +1,205 @@
+{
+  "mean": -0.023129544801897366,
+  "lo": -0.06345776723889134,
+  "hi": 0.014561810962479263,
+  "blocks": 14,
+  "pairs": [
+    {
+      "seed": 40101,
+      "reduction": 0.09502144833242332,
+      "native": {
+        "p95_ns": 547163750,
+        "correct": 7,
+        "count": 20
+      },
+      "protect": {
+        "p95_ns": 495171458,
+        "correct": 8,
+        "count": 20
+      }
+    },
+    {
+      "seed": 40102,
+      "reduction": 0.005774200368598659,
+      "native": {
+        "p95_ns": 502623708,
+        "correct": 9,
+        "count": 20
+      },
+      "protect": {
+        "p95_ns": 499721458,
+        "correct": 9,
+        "count": 20
+      }
+    },
+    {
+      "seed": 40103,
+      "reduction": 0.05439888490262801,
+      "native": {
+        "p95_ns": 533123667,
+        "correct": 11,
+        "count": 20
+      },
+      "protect": {
+        "p95_ns": 504122334,
+        "correct": 11,
+        "count": 20
+      }
+    },
+    {
+      "seed": 40104,
+      "reduction": -0.02921200650960576,
+      "native": {
+        "p95_ns": 553734917,
+        "correct": 14,
+        "count": 20
+      },
+      "protect": {
+        "p95_ns": 569910625,
+        "correct": 12,
+        "count": 20
+      }
+    },
+    {
+      "seed": 40105,
+      "reduction": 0.0031712049469660997,
+      "native": {
+        "p95_ns": 553312709,
+        "correct": 10,
+        "count": 20
+      },
+      "protect": {
+        "p95_ns": 551558041,
+        "correct": 10,
+        "count": 20
+      }
+    },
+    {
+      "seed": 40106,
+      "reduction": -0.039976866429192404,
+      "native": {
+        "p95_ns": 503367167,
+        "correct": 10,
+        "count": 20
+      },
+      "protect": {
+        "p95_ns": 523490209,
+        "correct": 10,
+        "count": 20
+      }
+    },
+    {
+      "seed": 40107,
+      "reduction": -0.03818931192774322,
+      "native": {
+        "p95_ns": 529223125,
+        "correct": 10,
+        "count": 20
+      },
+      "protect": {
+        "p95_ns": 549433792,
+        "correct": 9,
+        "count": 20
+      }
+    },
+    {
+      "seed": 40108,
+      "reduction": -0.022253173594354303,
+      "native": {
+        "p95_ns": 544502875,
+        "correct": 10,
+        "count": 20
+      },
+      "protect": {
+        "p95_ns": 556619792,
+        "correct": 10,
+        "count": 20
+      }
+    },
+    {
+      "seed": 40109,
+      "reduction": -0.1105593418281372,
+      "native": {
+        "p95_ns": 498775500,
+        "correct": 11,
+        "count": 20
+      },
+      "protect": {
+        "p95_ns": 553919791,
+        "correct": 11,
+        "count": 20
+      }
+    },
+    {
+      "seed": 40110,
+      "reduction": 0.015192769164936504,
+      "native": {
+        "p95_ns": 514411291,
+        "correct": 10,
+        "count": 20
+      },
+      "protect": {
+        "p95_ns": 506595959,
+        "correct": 10,
+        "count": 20
+      }
+    },
+    {
+      "seed": 40111,
+      "reduction": -0.16097640889671117,
+      "native": {
+        "p95_ns": 535587541,
+        "correct": 9,
+        "count": 20
+      },
+      "protect": {
+        "p95_ns": 621804500,
+        "correct": 9,
+        "count": 20
+      }
+    },
+    {
+      "seed": 40112,
+      "reduction": 0.08065972884787664,
+      "native": {
+        "p95_ns": 549212000,
+        "correct": 6,
+        "count": 20
+      },
+      "protect": {
+        "p95_ns": 504912709,
+        "correct": 6,
+        "count": 20
+      }
+    },
+    {
+      "seed": 40113,
+      "reduction": -0.016657308112014935,
+      "native": {
+        "p95_ns": 541431541,
+        "correct": 10,
+        "count": 20
+      },
+      "protect": {
+        "p95_ns": 550450333,
+        "correct": 10,
+        "count": 20
+      }
+    },
+    {
+      "seed": 40114,
+      "reduction": -0.1602074464922334,
+      "native": {
+        "p95_ns": 443574625,
+        "correct": 8,
+        "count": 20
+      },
+      "protect": {
+        "p95_ns": 514638583,
+        "correct": 8,
+        "count": 20
+      }
+    }
+  ],
+  "agrees_with_report": true
+}

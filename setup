@@ -1,0 +1,18 @@
+#!/bin/sh
+set -eu
+umask 077
+cd "$(dirname "$0")"
+export UV_CACHE_DIR="$PWD/.cache/uv"
+py="${PYTHON:-python3.14}"
+"$py" -c 'import sys; assert sys.version_info[:3]==(3,14,7), "Expected Python 3.14.7"'
+command -v uv > /dev/null
+for name in .venv .aux; do
+    if [ ! -x "$name/bin/python" ]; then
+        uv --no-config venv --python "$py" "$name"
+    fi
+    "$name/bin/python" -c 'import sys; assert sys.version_info[:3]==(3,14,7)'
+    if [ "$name" = .venv ]; then deps=requirements-live.txt; else deps=requirements-aux.txt; fi
+    uv --no-config pip install --python "$name/bin/python" --only-binary :all: --index-url https://pypi.org/simple -r "$deps"
+done
+.venv/bin/python scripts/model.py
+.venv/bin/python -B -c 'from infer.engine import check_engine; print(check_engine())'

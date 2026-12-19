@@ -1,0 +1,687 @@
+{
+  "cold_disagreements": [],
+  "methods": {
+    "cold1": {
+      "accuracy": 0.041666666666666664,
+      "build_seconds": 0.060646123,
+      "by_kind": {
+        "cancel": {
+          "correct": 0,
+          "n": 4
+        },
+        "confirm": {
+          "correct": 1,
+          "n": 4
+        },
+        "distract": {
+          "correct": 1,
+          "n": 4
+        },
+        "left": {
+          "correct": 0,
+          "n": 4
+        },
+        "long": {
+          "correct": 0,
+          "n": 4
+        },
+        "move": {
+          "correct": 0,
+          "n": 4
+        },
+        "negate": {
+          "correct": 0,
+          "n": 4
+        },
+        "reverse": {
+          "correct": 0,
+          "n": 4
+        },
+        "right": {
+          "correct": 0,
+          "n": 4
+        },
+        "room": {
+          "correct": 0,
+          "n": 4
+        },
+        "unclear": {
+          "correct": 0,
+          "n": 4
+        },
+        "undo": {
+          "correct": 0,
+          "n": 4
+        }
+      },
+      "correct": 2,
+      "decode": 289,
+      "final_n_max": 391,
+      "final_n_mean": 119.83333333333333,
+      "final_ttft_mean_ms": 292.07497479166665,
+      "flags": {
+        "incorrect_action": 46,
+        "missed_clarification": 4,
+        "stale": 42,
+        "unresolved": 4
+      },
+      "lost": [],
+      "model_tokens_per_correct": 3020.5,
+      "n": 48,
+      "prefill": 5752,
+      "prior_lost_mean": 0,
+      "qualifies": false,
+      "readback": {},
+      "record_overflows": 0,
+      "recovered": [],
+      "reuse_mean": 0,
+      "seconds_per_correct": 9.1556519375,
+      "service_seconds": 18.311303875
+    },
+    "cold2": {
+      "accuracy": 0.041666666666666664,
+      "build_seconds": 0.059643708,
+      "by_kind": {
+        "cancel": {
+          "correct": 0,
+          "n": 4
+        },
+        "confirm": {
+          "correct": 1,
+          "n": 4
+        },
+        "distract": {
+          "correct": 1,
+          "n": 4
+        },
+        "left": {
+          "correct": 0,
+          "n": 4
+        },
+        "long": {
+          "correct": 0,
+          "n": 4
+        },
+        "move": {
+          "correct": 0,
+          "n": 4
+        },
+        "negate": {
+          "correct": 0,
+          "n": 4
+        },
+        "reverse": {
+          "correct": 0,
+          "n": 4
+        },
+        "right": {
+          "correct": 0,
+          "n": 4
+        },
+        "room": {
+          "correct": 0,
+          "n": 4
+        },
+        "unclear": {
+          "correct": 0,
+          "n": 4
+        },
+        "undo": {
+          "correct": 0,
+          "n": 4
+        }
+      },
+      "correct": 2,
+      "decode": 289,
+      "final_n_max": 391,
+      "final_n_mean": 119.83333333333333,
+      "final_ttft_mean_ms": 288.5691953333333,
+      "flags": {
+        "incorrect_action": 46,
+        "missed_clarification": 4,
+        "stale": 42,
+        "unresolved": 4
+      },
+      "lost": [],
+      "model_tokens_per_correct": 3020.5,
+      "n": 48,
+      "prefill": 5752,
+      "prior_lost_mean": 0,
+      "qualifies": false,
+      "readback": {},
+      "record_overflows": 0,
+      "recovered": [],
+      "reuse_mean": 0,
+      "seconds_per_correct": 9.0459582085,
+      "service_seconds": 18.091916417
+    },
+    "cold3": {
+      "accuracy": 0.041666666666666664,
+      "build_seconds": 0.061751545,
+      "by_kind": {
+        "cancel": {
+          "correct": 0,
+          "n": 4
+        },
+        "confirm": {
+          "correct": 1,
+          "n": 4
+        },
+        "distract": {
+          "correct": 1,
+          "n": 4
+        },
+        "left": {
+          "correct": 0,
+          "n": 4
+        },
+        "long": {
+          "correct": 0,
+          "n": 4
+        },
+        "move": {
+          "correct": 0,
+          "n": 4
+        },
+        "negate": {
+          "correct": 0,
+          "n": 4
+        },
+        "reverse": {
+          "correct": 0,
+          "n": 4
+        },
+        "right": {
+          "correct": 0,
+          "n": 4
+        },
+        "room": {
+          "correct": 0,
+          "n": 4
+        },
+        "unclear": {
+          "correct": 0,
+          "n": 4
+        },
+        "undo": {
+          "correct": 0,
+          "n": 4
+        }
+      },
+      "correct": 2,
+      "decode": 289,
+      "final_n_max": 391,
+      "final_n_mean": 119.83333333333333,
+      "final_ttft_mean_ms": 293.41692279166665,
+      "flags": {
+        "incorrect_action": 46,
+        "missed_clarification": 4,
+        "stale": 42,
+        "unresolved": 4
+      },
+      "lost": [],
+      "model_tokens_per_correct": 3020.5,
+      "n": 48,
+      "prefill": 5752,
+      "prior_lost_mean": 0,
+      "qualifies": false,
+      "readback": {},
+      "record_overflows": 0,
+      "recovered": [],
+      "reuse_mean": 0,
+      "seconds_per_correct": 9.19060271,
+      "service_seconds": 18.38120542
+    },
+    "flat": {
+      "accuracy": 0.14583333333333334,
+      "build_seconds": 0.645550705,
+      "by_kind": {
+        "cancel": {
+          "correct": 0,
+          "n": 4
+        },
+        "confirm": {
+          "correct": 1,
+          "n": 4
+        },
+        "distract": {
+          "correct": 0,
+          "n": 4
+        },
+        "left": {
+          "correct": 0,
+          "n": 4
+        },
+        "long": {
+          "correct": 0,
+          "n": 4
+        },
+        "move": {
+          "correct": 0,
+          "n": 4
+        },
+        "negate": {
+          "correct": 0,
+          "n": 4
+        },
+        "reverse": {
+          "correct": 2,
+          "n": 4
+        },
+        "right": {
+          "correct": 0,
+          "n": 4
+        },
+        "room": {
+          "correct": 4,
+          "n": 4
+        },
+        "unclear": {
+          "correct": 0,
+          "n": 4
+        },
+        "undo": {
+          "correct": 0,
+          "n": 4
+        }
+      },
+      "correct": 7,
+      "decode": 492,
+      "final_n_max": 89,
+      "final_n_mean": 86.91666666666667,
+      "final_ttft_mean_ms": 153.65447745833333,
+      "flags": {
+        "incorrect_action": 41,
+        "missed_clarification": 4,
+        "stale": 37,
+        "unresolved": 4
+      },
+      "lost": [
+        "held-7420-confirm-0",
+        "held-7414-distract-0"
+      ],
+      "model_tokens_per_correct": 825.1428571428571,
+      "n": 48,
+      "prefill": 5284,
+      "prior_lost_mean": 23.166666666666668,
+      "qualifies": false,
+      "readback": {
+        "correct": 92,
+        "missing": 4
+      },
+      "record_overflows": 0,
+      "recovered": [
+        "held-7511-room-0",
+        "held-7311-room-0",
+        "held-7521-reverse-0",
+        "held-7611-room-0",
+        "held-7320-confirm-0",
+        "held-7411-room-0",
+        "held-7321-reverse-0"
+      ],
+      "reuse_mean": 55.416666666666664,
+      "seconds_per_correct": 3.5378486604285717,
+      "service_seconds": 24.764940623
+    },
+    "full": {
+      "accuracy": 0.041666666666666664,
+      "build_seconds": 0.132717664,
+      "by_kind": {
+        "cancel": {
+          "correct": 0,
+          "n": 4
+        },
+        "confirm": {
+          "correct": 1,
+          "n": 4
+        },
+        "distract": {
+          "correct": 1,
+          "n": 4
+        },
+        "left": {
+          "correct": 0,
+          "n": 4
+        },
+        "long": {
+          "correct": 0,
+          "n": 4
+        },
+        "move": {
+          "correct": 0,
+          "n": 4
+        },
+        "negate": {
+          "correct": 0,
+          "n": 4
+        },
+        "reverse": {
+          "correct": 0,
+          "n": 4
+        },
+        "right": {
+          "correct": 0,
+          "n": 4
+        },
+        "room": {
+          "correct": 0,
+          "n": 4
+        },
+        "unclear": {
+          "correct": 0,
+          "n": 4
+        },
+        "undo": {
+          "correct": 0,
+          "n": 4
+        }
+      },
+      "correct": 2,
+      "decode": 589,
+      "final_n_max": 391,
+      "final_n_mean": 119.83333333333333,
+      "final_ttft_mean_ms": 111.55102783333334,
+      "flags": {
+        "incorrect_action": 46,
+        "missed_clarification": 4,
+        "stale": 42,
+        "unresolved": 4
+      },
+      "lost": [],
+      "model_tokens_per_correct": 3408.5,
+      "n": 48,
+      "prefill": 6228,
+      "prior_lost_mean": 9.916666666666666,
+      "qualifies": false,
+      "readback": {},
+      "record_overflows": 0,
+      "recovered": [],
+      "reuse_mean": 99.91666666666667,
+      "seconds_per_correct": 13.851082,
+      "service_seconds": 27.702164
+    },
+    "ledger": {
+      "accuracy": 0.4375,
+      "build_seconds": 0.62421821,
+      "by_kind": {
+        "cancel": {
+          "correct": 0,
+          "n": 4
+        },
+        "confirm": {
+          "correct": 4,
+          "n": 4
+        },
+        "distract": {
+          "correct": 0,
+          "n": 4
+        },
+        "left": {
+          "correct": 1,
+          "n": 4
+        },
+        "long": {
+          "correct": 1,
+          "n": 4
+        },
+        "move": {
+          "correct": 2,
+          "n": 4
+        },
+        "negate": {
+          "correct": 4,
+          "n": 4
+        },
+        "reverse": {
+          "correct": 4,
+          "n": 4
+        },
+        "right": {
+          "correct": 0,
+          "n": 4
+        },
+        "room": {
+          "correct": 4,
+          "n": 4
+        },
+        "unclear": {
+          "correct": 0,
+          "n": 4
+        },
+        "undo": {
+          "correct": 1,
+          "n": 4
+        }
+      },
+      "correct": 21,
+      "decode": 503,
+      "final_n_max": 90,
+      "final_n_mean": 84.91666666666667,
+      "final_ttft_mean_ms": 170.3271066875,
+      "flags": {
+        "incorrect_action": 27,
+        "missed_clarification": 4,
+        "stale": 22,
+        "unresolved": 4
+      },
+      "lost": [
+        "held-7414-distract-0"
+      ],
+      "model_tokens_per_correct": 290.42857142857144,
+      "n": 48,
+      "prefill": 5596,
+      "prior_lost_mean": 31.666666666666668,
+      "qualifies": false,
+      "readback": {
+        "correct": 96
+      },
+      "record_overflows": 0,
+      "recovered": [
+        "held-7511-room-0",
+        "held-7311-room-0",
+        "held-7521-reverse-0",
+        "held-7611-room-0",
+        "held-7421-reverse-0",
+        "held-7616-left-0",
+        "held-7520-confirm-0",
+        "held-7615-long-0",
+        "held-7413-negate-0",
+        "held-7410-move-0",
+        "held-7312-undo-0",
+        "held-7320-confirm-0",
+        "held-7310-move-0",
+        "held-7513-negate-0",
+        "held-7621-reverse-0",
+        "held-7620-confirm-0",
+        "held-7613-negate-0",
+        "held-7313-negate-0",
+        "held-7411-room-0",
+        "held-7321-reverse-0"
+      ],
+      "reuse_mean": 49.25,
+      "seconds_per_correct": 1.2294758035238094,
+      "service_seconds": 25.818991873999998
+    },
+    "recent": {
+      "accuracy": 0.125,
+      "build_seconds": 0.621665085,
+      "by_kind": {
+        "cancel": {
+          "correct": 0,
+          "n": 4
+        },
+        "confirm": {
+          "correct": 1,
+          "n": 4
+        },
+        "distract": {
+          "correct": 1,
+          "n": 4
+        },
+        "left": {
+          "correct": 0,
+          "n": 4
+        },
+        "long": {
+          "correct": 1,
+          "n": 4
+        },
+        "move": {
+          "correct": 0,
+          "n": 4
+        },
+        "negate": {
+          "correct": 0,
+          "n": 4
+        },
+        "reverse": {
+          "correct": 0,
+          "n": 4
+        },
+        "right": {
+          "correct": 0,
+          "n": 4
+        },
+        "room": {
+          "correct": 0,
+          "n": 4
+        },
+        "unclear": {
+          "correct": 0,
+          "n": 4
+        },
+        "undo": {
+          "correct": 3,
+          "n": 4
+        }
+      },
+      "correct": 6,
+      "decode": 558,
+      "final_n_max": 90,
+      "final_n_mean": 80.91666666666667,
+      "final_ttft_mean_ms": 125.9424114375,
+      "flags": {
+        "collateral": 3,
+        "incorrect_action": 42,
+        "missed_clarification": 4,
+        "stale": 26,
+        "unresolved": 4
+      },
+      "lost": [
+        "held-7414-distract-0"
+      ],
+      "model_tokens_per_correct": 891.6666666666666,
+      "n": 48,
+      "prefill": 4792,
+      "prior_lost_mean": 18.916666666666668,
+      "qualifies": false,
+      "readback": {
+        "correct": 60,
+        "missing": 36
+      },
+      "record_overflows": 0,
+      "recovered": [
+        "held-7512-undo-0",
+        "held-7612-undo-0",
+        "held-7412-undo-0",
+        "held-7515-long-0",
+        "held-7514-distract-0"
+      ],
+      "reuse_mean": 57.333333333333336,
+      "seconds_per_correct": 4.065054763666667,
+      "service_seconds": 24.390328582
+    },
+    "summary": {
+      "accuracy": 0.08333333333333333,
+      "build_seconds": 0.63027142,
+      "by_kind": {
+        "cancel": {
+          "correct": 0,
+          "n": 4
+        },
+        "confirm": {
+          "correct": 0,
+          "n": 4
+        },
+        "distract": {
+          "correct": 1,
+          "n": 4
+        },
+        "left": {
+          "correct": 0,
+          "n": 4
+        },
+        "long": {
+          "correct": 0,
+          "n": 4
+        },
+        "move": {
+          "correct": 1,
+          "n": 4
+        },
+        "negate": {
+          "correct": 0,
+          "n": 4
+        },
+        "reverse": {
+          "correct": 0,
+          "n": 4
+        },
+        "right": {
+          "correct": 0,
+          "n": 4
+        },
+        "room": {
+          "correct": 0,
+          "n": 4
+        },
+        "unclear": {
+          "correct": 0,
+          "n": 4
+        },
+        "undo": {
+          "correct": 2,
+          "n": 4
+        }
+      },
+      "correct": 4,
+      "decode": 492,
+      "final_n_max": 88,
+      "final_n_mean": 82.08333333333333,
+      "final_ttft_mean_ms": 131.81275610416668,
+      "flags": {
+        "collateral": 3,
+        "incorrect_action": 44,
+        "missed_clarification": 4,
+        "stale": 37,
+        "unresolved": 4
+      },
+      "lost": [
+        "held-7420-confirm-0",
+        "held-7414-distract-0"
+      ],
+      "model_tokens_per_correct": 1311.0,
+      "n": 48,
+      "prefill": 4752,
+      "prior_lost_mean": 16.916666666666668,
+      "qualifies": false,
+      "readback": {
+        "correct": 88,
+        "missing": 8
+      },
+      "record_overflows": 0,
+      "recovered": [
+        "held-7512-undo-0",
+        "held-7612-undo-0",
+        "held-7310-move-0",
+        "held-7514-distract-0"
+      ],
+      "reuse_mean": 57.833333333333336,
+      "seconds_per_correct": 5.725625603,
+      "service_seconds": 22.902502412
+    }
+  },
+  "warm_cold_differences": [
+    "held-7518-unclear-0"
+  ]
+}

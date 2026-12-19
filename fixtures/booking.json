@@ -1,0 +1,285 @@
+[
+  {
+    "name": "example-bias",
+    "observed": {
+      "cache_n": 0,
+      "predicted_ms": 43.113,
+      "predicted_n": 5,
+      "predicted_per_second": 92.77944007607914,
+      "predicted_per_token_ms": 10.77825,
+      "prompt_ms": 191.675,
+      "prompt_n": 74,
+      "prompt_per_second": 386.0701708621364,
+      "prompt_per_token_ms": 2.590202702702703
+    },
+    "pieces": [
+      {
+        "generated": 1,
+        "ids": [
+          32
+        ],
+        "kind": "visible",
+        "offset_ns": 193233583,
+        "text": "A"
+      },
+      {
+        "generated": 2,
+        "ids": [
+          3128
+        ],
+        "kind": "visible",
+        "offset_ns": 201442541,
+        "text": " Mon"
+      },
+      {
+        "generated": 3,
+        "ids": [
+          431
+        ],
+        "kind": "visible",
+        "offset_ns": 208934750,
+        "text": " R"
+      },
+      {
+        "generated": 4,
+        "ids": [
+          17
+        ],
+        "kind": "visible",
+        "offset_ns": 216341458,
+        "text": "2"
+      },
+      {
+        "generated": 5,
+        "ids": [
+          151645
+        ],
+        "kind": "empty",
+        "offset_ns": 236286416,
+        "text": ""
+      }
+    ],
+    "rendered": "<|im_start|>system\nTrack the latest booking. Keep unchanged fields. Return event, day and room like A Mon R1. ASK if ambiguous. Use DROP A to cancel.<|im_end|>\n<|im_start|>user\nWorkshop A: book Tue in R2.\nMove A to Thu.\nChange only A's room to R5.\nFinal booking for A?<|im_end|>\n<|im_start|>assistant\n",
+    "request": {
+      "ids": [
+        151644,
+        8948,
+        198,
+        15667,
+        279,
+        5535,
+        21857,
+        13,
+        13655,
+        34857,
+        5043,
+        13,
+        3411,
+        1538,
+        11,
+        1899,
+        323,
+        3054,
+        1075,
+        362,
+        3128,
+        431,
+        16,
+        13,
+        5752,
+        42,
+        421,
+        54761,
+        13,
+        5443,
+        56942,
+        362,
+        311,
+        9121,
+        13,
+        151645,
+        198,
+        151644,
+        872,
+        198,
+        6776,
+        8675,
+        362,
+        25,
+        2311,
+        39167,
+        304,
+        431,
+        17,
+        624,
+        9860,
+        362,
+        311,
+        35892,
+        624,
+        4072,
+        1172,
+        362,
+        594,
+        3054,
+        311,
+        431,
+        20,
+        624,
+        19357,
+        21857,
+        369,
+        362,
+        30,
+        151645,
+        198,
+        151644,
+        77091,
+        198
+      ],
+      "limit": 12,
+      "rid": "first",
+      "session": "one"
+    },
+    "sha": "145953d9f2e156d9b830664002598020b816a1b70a1edaf80f6c4a585bdb654f"
+  },
+  {
+    "name": "no-example",
+    "observed": {
+      "cache_n": 0,
+      "predicted_ms": 38.945,
+      "predicted_n": 5,
+      "predicted_per_second": 102.70894851713956,
+      "predicted_per_token_ms": 9.73625,
+      "prompt_ms": 173.77,
+      "prompt_n": 69,
+      "prompt_per_second": 397.07659549979854,
+      "prompt_per_token_ms": 2.5184057971014493
+    },
+    "pieces": [
+      {
+        "generated": 1,
+        "ids": [
+          32
+        ],
+        "kind": "visible",
+        "offset_ns": 174283667,
+        "text": "A"
+      },
+      {
+        "generated": 2,
+        "ids": [
+          35892
+        ],
+        "kind": "visible",
+        "offset_ns": 192922167,
+        "text": " Thu"
+      },
+      {
+        "generated": 3,
+        "ids": [
+          431
+        ],
+        "kind": "visible",
+        "offset_ns": 199704167,
+        "text": " R"
+      },
+      {
+        "generated": 4,
+        "ids": [
+          20
+        ],
+        "kind": "visible",
+        "offset_ns": 206446250,
+        "text": "5"
+      },
+      {
+        "generated": 5,
+        "ids": [
+          151645
+        ],
+        "kind": "empty",
+        "offset_ns": 213173292,
+        "text": ""
+      }
+    ],
+    "rendered": "<|im_start|>system\nTrack the latest booking. Keep unchanged fields. Return event, day and room. ASK if ambiguous. Use DROP A to cancel.<|im_end|>\n<|im_start|>user\nWorkshop A: book Tue in R2.\nMove A to Thu.\nChange only A's room to R5.\nFinal booking for A?<|im_end|>\n<|im_start|>assistant\n",
+    "request": {
+      "ids": [
+        151644,
+        8948,
+        198,
+        15667,
+        279,
+        5535,
+        21857,
+        13,
+        13655,
+        34857,
+        5043,
+        13,
+        3411,
+        1538,
+        11,
+        1899,
+        323,
+        3054,
+        13,
+        5752,
+        42,
+        421,
+        54761,
+        13,
+        5443,
+        56942,
+        362,
+        311,
+        9121,
+        13,
+        151645,
+        198,
+        151644,
+        872,
+        198,
+        6776,
+        8675,
+        362,
+        25,
+        2311,
+        39167,
+        304,
+        431,
+        17,
+        624,
+        9860,
+        362,
+        311,
+        35892,
+        624,
+        4072,
+        1172,
+        362,
+        594,
+        3054,
+        311,
+        431,
+        20,
+        624,
+        19357,
+        21857,
+        369,
+        362,
+        30,
+        151645,
+        198,
+        151644,
+        77091,
+        198
+      ],
+      "limit": 12,
+      "rid": "1-0",
+      "session": "single"
+    },
+    "sha": "c830f6389669b05597361e4b47d203e5cac4a94dd71e8fc79ee0186490341f69"
+  }
+]

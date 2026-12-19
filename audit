@@ -1,0 +1,14 @@
+#!/bin/sh
+set -eu
+umask 077
+cd "$(dirname "$0")"
+if [ -n "${PYTHON:-}" ]; then
+    p="$PYTHON"
+elif [ -x .venv/bin/python ]; then
+    p=.venv/bin/python
+elif command -v python3.14 > /dev/null 2>&1; then
+    p=python3.14
+else
+    p=python3
+fi
+exec "$p" -IBS scripts/verify.py "$@"

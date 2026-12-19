@@ -1,0 +1,16 @@
+{
+  "cases": 48,
+  "rows": 384,
+  "sources": [
+    {
+      "excluded_rows": 7,
+      "kept_cases": 37,
+      "sha": "b2ff799a03e80e519c52db530619d4f931568edf6f3977fc0ad897b53f41cbe5"
+    },
+    {
+      "excluded_rows": 0,
+      "kept_cases": 11,
+      "sha": "07085d9080b070555b34bf355ac03486e33cb8b7e5033aea82f2e0013e783bec"
+    }
+  ]
+}

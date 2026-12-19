@@ -1,0 +1,385 @@
+key,method,expected,text,ok,flags,previous_fields,prefill,decode,final_n,lcp,actual_hit,lost_prior,seconds
+held-7511-room-0,cold1,B Tue R8,B Tue R5,False,"[""incorrect_action"",""stale""]",,86,7,86,0,0,0,0.2687875
+held-7511-room-0,flat,B Tue R8,B Tue R8,True,[],"{""day"":""correct"",""room"":""correct""}",114,10,88,56,56,26,0.385567083
+held-7511-room-0,summary,B Tue R8,B Tue R5,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",99,10,82,59,59,17,0.39473287599999995
+held-7511-room-0,ledger,B Tue R8,B Tue R8,True,[],"{""day"":""correct"",""room"":""correct""}",122,12,84,48,48,38,0.470483708
+held-7511-room-0,cold2,B Tue R8,B Tue R5,False,"[""incorrect_action"",""stale""]",,86,7,86,0,0,0,0.259238292
+held-7511-room-0,full,B Tue R8,B Tue R5,False,"[""incorrect_action"",""stale""]",,96,13,86,68,68,10,0.42162770800000005
+held-7511-room-0,recent,B Tue R8,B Tue R5,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",96,13,86,68,68,10,0.428786458
+held-7511-room-0,cold3,B Tue R8,B Tue R5,False,"[""incorrect_action"",""stale""]",,86,7,86,0,0,0,0.25921775
+held-7318-unclear-0,cold3,ASK,A Thu R3,False,"[""incorrect_action"",""missed_clarification"",""unresolved""]",,92,5,92,0,0,0,0.245685417
+held-7318-unclear-0,flat,ASK,A Mon R3,False,"[""incorrect_action"",""missed_clarification"",""unresolved""]","{""day"":""correct"",""room"":""correct""}",116,10,86,49,49,30,0.399212958
+held-7318-unclear-0,cold1,ASK,A Thu R3,False,"[""incorrect_action"",""missed_clarification"",""unresolved""]",,92,5,92,0,0,0,0.241124
+held-7318-unclear-0,cold2,ASK,A Thu R3,False,"[""incorrect_action"",""missed_clarification"",""unresolved""]",,92,5,92,0,0,0,0.24174375
+held-7318-unclear-0,recent,ASK,A Mon R1,False,"[""incorrect_action"",""missed_clarification"",""unresolved""]","{""day"":""correct"",""room"":""missing""}",108,11,82,49,49,26,0.44061812499999997
+held-7318-unclear-0,full,ASK,A Thu R3,False,"[""incorrect_action"",""missed_clarification"",""unresolved""]",,102,10,92,65,65,10,0.41238570799999996
+held-7318-unclear-0,ledger,ASK,A Mon R3,False,"[""incorrect_action"",""missed_clarification"",""unresolved""]","{""day"":""correct"",""room"":""correct""}",124,10,90,49,49,34,0.410385791
+held-7318-unclear-0,summary,ASK,A Thu R3,False,"[""incorrect_action"",""missed_clarification"",""unresolved""]","{""day"":""correct"",""room"":""correct""}",102,11,88,59,59,14,0.429773333
+held-7519-cancel-0,recent,DROP A,A Mon R1,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",90,11,80,65,65,10,0.387343042
+held-7519-cancel-0,summary,DROP A,A Mon R1,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",90,10,76,59,59,14,0.35713412499999997
+held-7519-cancel-0,cold2,DROP A,A Mon R1,False,"[""incorrect_action"",""stale""]",,80,5,80,0,0,0,0.242363458
+held-7519-cancel-0,cold1,DROP A,A Mon R1,False,"[""incorrect_action"",""stale""]",,80,5,80,0,0,0,0.247288916
+held-7519-cancel-0,cold3,DROP A,A Mon R1,False,"[""incorrect_action"",""stale""]",,80,5,80,0,0,0,0.242913125
+held-7519-cancel-0,flat,DROP A,A Mon R1,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",105,10,82,56,56,23,0.407189084
+held-7519-cancel-0,ledger,DROP A,A Mon R1,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",113,10,86,56,56,27,0.44610479199999997
+held-7519-cancel-0,full,DROP A,A Mon R1,False,"[""incorrect_action"",""stale""]",,90,11,80,65,65,10,0.380085333
+held-7311-room-0,recent,B Wed R2,B Wed R8,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",96,12,86,68,68,10,0.446794458
+held-7311-room-0,ledger,B Wed R2,B Wed R2,True,[],"{""day"":""correct"",""room"":""correct""}",122,12,84,48,48,38,0.531423041
+held-7311-room-0,summary,B Wed R2,B Wed R8,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",99,10,82,59,59,17,0.49284370899999996
+held-7311-room-0,flat,B Wed R2,B Wed R2,True,[],"{""day"":""correct"",""room"":""correct""}",114,10,88,56,56,26,0.465254417
+held-7311-room-0,cold3,B Wed R2,B Wed R8,False,"[""incorrect_action"",""stale""]",,86,6,86,0,0,0,0.317449042
+held-7311-room-0,cold2,B Wed R2,B Wed R8,False,"[""incorrect_action"",""stale""]",,86,6,86,0,0,0,0.323100083
+held-7311-room-0,full,B Wed R2,B Wed R8,False,"[""incorrect_action"",""stale""]",,96,12,86,68,68,10,0.540377334
+held-7311-room-0,cold1,B Wed R2,B Wed R8,False,"[""incorrect_action"",""stale""]",,86,6,86,0,0,0,0.330861167
+held-7512-undo-0,flat,A Tue R8,A Wed R3,False,"[""incorrect_action"",""stale""]","{""day"":""missing"",""room"":""correct""}",121,12,86,48,48,35,0.629178875
+held-7512-undo-0,full,A Tue R8,A Fri R3,False,"[""incorrect_action"",""stale""]",,110,13,100,80,80,10,0.58496675
+held-7512-undo-0,cold2,A Tue R8,A Fri R3,False,"[""incorrect_action"",""stale""]",,100,6,100,0,0,0,0.370650458
+held-7512-undo-0,cold1,A Tue R8,A Fri R3,False,"[""incorrect_action"",""stale""]",,100,6,100,0,0,0,0.371345
+held-7512-undo-0,summary,A Tue R8,A Tue R8,True,[],"{""day"":""correct"",""room"":""missing""}",122,11,86,49,49,36,0.591898833
+held-7512-undo-0,recent,A Tue R8,A Tue R8,True,[],"{""day"":""correct"",""room"":""missing""}",131,13,90,49,49,41,0.66558125
+held-7512-undo-0,cold3,A Tue R8,A Fri R3,False,"[""incorrect_action"",""stale""]",,100,6,100,0,0,0,0.374330167
+held-7512-undo-0,ledger,A Tue R8,A Tue R3,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",126,11,87,48,48,39,0.638593375
+held-7316-right-0,ledger,B Fri R1,B Fri R4,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",106,10,84,49,49,22,0.6131955419999999
+held-7316-right-0,flat,B Fri R1,B Thu R4,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",98,10,88,61,61,10,0.555990124
+held-7316-right-0,cold1,B Fri R1,B Thu R1,False,"[""incorrect_action"",""stale""]",,126,7,126,0,0,0,0.436743583
+held-7316-right-0,cold2,B Fri R1,B Thu R1,False,"[""incorrect_action"",""stale""]",,126,7,126,0,0,0,0.446944041
+held-7316-right-0,cold3,B Fri R1,B Thu R1,False,"[""incorrect_action"",""stale""]",,126,7,126,0,0,0,0.405982666
+held-7316-right-0,recent,B Fri R1,DROP B,False,"[""incorrect_action""]","{""day"":""missing"",""room"":""missing""}",96,8,69,48,48,27,0.463169834
+held-7316-right-0,full,B Fri R1,B Thu R1,False,"[""incorrect_action"",""stale""]",,136,14,126,105,105,10,0.6505634579999999
+held-7316-right-0,summary,B Fri R1,B Thu R4,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",92,10,82,61,61,10,0.48696170699999997
+held-7521-reverse-0,recent,A Mon R4,A Fri R7,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",95,12,85,68,68,10,0.5475238330000001
+held-7521-reverse-0,cold1,A Mon R4,A Fri R7,False,"[""incorrect_action"",""stale""]",,85,6,85,0,0,0,0.350012542
+held-7521-reverse-0,full,A Mon R4,A Fri R7,False,"[""incorrect_action"",""stale""]",,95,12,85,68,68,10,0.555435376
+held-7521-reverse-0,cold3,A Mon R4,A Fri R7,False,"[""incorrect_action"",""stale""]",,85,6,85,0,0,0,0.352902583
+held-7521-reverse-0,summary,A Mon R4,A Fri R7,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",98,10,81,59,59,17,0.500932583
+held-7521-reverse-0,flat,A Mon R4,A Mon R4,True,[],"{""day"":""correct"",""room"":""correct""}",113,10,87,56,56,26,0.543129376
+held-7521-reverse-0,ledger,A Mon R4,A Mon R4,True,[],"{""day"":""correct"",""room"":""correct""}",121,10,83,48,48,38,0.568085125
+held-7521-reverse-0,cold2,A Mon R4,A Fri R7,False,"[""incorrect_action"",""stale""]",,85,6,85,0,0,0,0.348591708
+held-7516-right-0,full,A Mon R2,A Tue R6,False,"[""incorrect_action"",""stale""]",,136,13,126,105,105,10,0.6235156669999999
+held-7516-right-0,summary,A Mon R2,A Tue R6,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",92,11,82,61,61,10,0.515524416
+held-7516-right-0,flat,A Mon R2,A Mon R6,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",98,11,88,61,61,10,0.5343140829999999
+held-7516-right-0,cold3,A Mon R2,A Tue R6,False,"[""incorrect_action"",""stale""]",,126,7,126,0,0,0,0.424162458
+held-7516-right-0,cold2,A Mon R2,A Tue R6,False,"[""incorrect_action"",""stale""]",,126,7,126,0,0,0,0.335656458
+held-7516-right-0,ledger,A Mon R2,A Mon R6,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",106,11,84,49,49,22,0.5085286259999999
+held-7516-right-0,cold1,A Mon R2,A Tue R6,False,"[""incorrect_action"",""stale""]",,126,7,126,0,0,0,0.403279542
+held-7516-right-0,recent,A Mon R2,A Wed R2,False,"[""incorrect_action""]","{""day"":""missing"",""room"":""missing""}",96,12,69,48,48,27,0.548600126
+held-7611-room-0,cold3,A Mon R7,A Mon R3,False,"[""incorrect_action"",""stale""]",,86,5,86,0,0,0,0.322308083
+held-7611-room-0,full,A Mon R7,A Mon R3,False,"[""incorrect_action"",""stale""]",,96,11,86,68,68,10,0.516646708
+held-7611-room-0,cold2,A Mon R7,A Mon R3,False,"[""incorrect_action"",""stale""]",,86,5,86,0,0,0,0.320105208
+held-7611-room-0,flat,A Mon R7,A Mon R7,True,[],"{""day"":""correct"",""room"":""correct""}",114,10,88,56,56,26,0.526743042
+held-7611-room-0,cold1,A Mon R7,A Mon R3,False,"[""incorrect_action"",""stale""]",,86,5,86,0,0,0,0.321615833
+held-7611-room-0,ledger,A Mon R7,A Mon R7,True,[],"{""day"":""correct"",""room"":""correct""}",122,11,84,48,48,38,0.592749708
+held-7611-room-0,summary,A Mon R7,A Mon R3,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",99,10,82,59,59,17,0.517659584
+held-7611-room-0,recent,A Mon R7,A Mon R3,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",96,11,86,68,68,10,0.533499167
+held-7314-distract-0,full,B Wed R2,B Thu R1,False,"[""incorrect_action"",""stale""]",,106,10,96,76,76,10,0.48847233300000004
+held-7314-distract-0,cold1,B Wed R2,B Thu R1,False,"[""incorrect_action"",""stale""]",,96,5,96,0,0,0,0.315664583
+held-7314-distract-0,cold3,B Wed R2,B Thu R1,False,"[""incorrect_action"",""stale""]",,96,5,96,0,0,0,0.31635725
+held-7314-distract-0,ledger,B Wed R2,B Fri R2,False,"[""incorrect_action""]","{""day"":""correct"",""room"":""correct""}",124,10,88,48,48,36,0.5991689579999999
+held-7314-distract-0,cold2,B Wed R2,B Thu R1,False,"[""incorrect_action"",""stale""]",,96,5,96,0,0,0,0.316867459
+held-7314-distract-0,recent,B Wed R2,A Wed R2,False,"[""collateral"",""incorrect_action""]","{""day"":""correct"",""room"":""missing""}",123,11,86,49,49,37,0.665152875
+held-7314-distract-0,summary,B Wed R2,A Wed R2,False,"[""collateral"",""incorrect_action""]","{""day"":""correct"",""room"":""missing""}",116,11,83,49,49,33,0.646993041
+held-7314-distract-0,flat,B Wed R2,B Wed R1,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",128,10,89,49,49,39,0.623701624
+held-7612-undo-0,flat,A Tue R1,A Wed R3,False,"[""incorrect_action"",""stale""]","{""day"":""missing"",""room"":""correct""}",121,12,86,48,48,35,0.659524166
+held-7612-undo-0,cold3,A Tue R1,A Mon R3,False,"[""incorrect_action"",""stale""]",,100,5,100,0,0,0,0.352069291
+held-7612-undo-0,cold1,A Tue R1,A Mon R3,False,"[""incorrect_action"",""stale""]",,100,5,100,0,0,0,0.348397125
+held-7612-undo-0,cold2,A Tue R1,A Mon R3,False,"[""incorrect_action"",""stale""]",,100,5,100,0,0,0,0.348820709
+held-7612-undo-0,ledger,A Tue R1,A Tue R3,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",126,11,87,48,48,39,0.619450583
+held-7612-undo-0,recent,A Tue R1,A Tue R1,True,[],"{""day"":""correct"",""room"":""missing""}",131,11,90,49,49,41,0.625390958
+held-7612-undo-0,full,A Tue R1,A Mon R3,False,"[""incorrect_action"",""stale""]",,110,11,100,80,80,10,0.549628918
+held-7612-undo-0,summary,A Tue R1,A Tue R1,True,[],"{""day"":""correct"",""room"":""missing""}",122,10,86,49,49,36,0.5685565
+held-7415-long-0,full,B Fri R1,B Mon R7,False,"[""incorrect_action"",""stale""]",,401,13,391,371,371,10,1.371601624
+held-7415-long-0,ledger,B Fri R1,B Fri R7,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",105,10,83,49,49,22,0.5669953750000001
+held-7415-long-0,recent,B Fri R1,B Thu R1,False,"[""incorrect_action""]","{""day"":""missing"",""room"":""missing""}",78,11,68,48,48,10,0.480007542
+held-7415-long-0,summary,B Fri R1,B Mon R7,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",91,10,81,61,61,10,0.45317825
+held-7415-long-0,cold3,B Fri R1,B Mon R7,False,"[""incorrect_action"",""stale""]",,391,6,391,0,0,0,1.098826125
+held-7415-long-0,cold1,B Fri R1,B Mon R7,False,"[""incorrect_action"",""stale""]",,391,6,391,0,0,0,1.140485625
+held-7415-long-0,flat,B Fri R1,B Mon R1,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",97,10,87,61,61,10,0.505314708
+held-7415-long-0,cold2,B Fri R1,B Mon R7,False,"[""incorrect_action"",""stale""]",,391,6,391,0,0,0,1.124262583
+held-7518-unclear-0,summary,ASK,A Wed R4,False,"[""incorrect_action"",""missed_clarification"",""unresolved""]","{""day"":""correct"",""room"":""correct""}",102,11,88,59,59,14,0.556788708
+held-7518-unclear-0,flat,ASK,A Tue R4,False,"[""incorrect_action"",""missed_clarification"",""unresolved""]","{""day"":""correct"",""room"":""correct""}",116,10,86,49,49,30,0.575087625
+held-7518-unclear-0,ledger,ASK,A Tue R4,False,"[""incorrect_action"",""missed_clarification"",""unresolved""]","{""day"":""correct"",""room"":""correct""}",124,12,90,49,49,34,0.660650542
+held-7518-unclear-0,cold2,ASK,DROP A,False,"[""incorrect_action"",""missed_clarification"",""unresolved""]",,92,6,92,0,0,0,0.348956042
+held-7518-unclear-0,recent,ASK,DROP A,False,"[""incorrect_action"",""missed_clarification"",""unresolved""]","{""day"":""correct"",""room"":""missing""}",108,13,82,49,49,26,0.646549042
+held-7518-unclear-0,cold3,ASK,DROP A,False,"[""incorrect_action"",""missed_clarification"",""unresolved""]",,92,6,92,0,0,0,0.348321792
+held-7518-unclear-0,full,ASK,A Thu R4,False,"[""incorrect_action"",""missed_clarification"",""unresolved""]",,102,14,92,65,65,10,0.627948959
+held-7518-unclear-0,cold1,ASK,DROP A,False,"[""incorrect_action"",""missed_clarification"",""unresolved""]",,92,6,92,0,0,0,0.34623275
+held-7421-reverse-0,cold2,A Tue R8,A Fri R7,False,"[""incorrect_action"",""stale""]",,85,6,85,0,0,0,0.376259875
+held-7421-reverse-0,full,A Tue R8,A Fri R7,False,"[""incorrect_action"",""stale""]",,95,12,85,68,68,10,0.596339
+held-7421-reverse-0,cold3,A Tue R8,A Fri R7,False,"[""incorrect_action"",""stale""]",,85,6,85,0,0,0,0.353435667
+held-7421-reverse-0,flat,A Tue R8,A Fri R8,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",113,10,87,56,56,26,0.532617126
+held-7421-reverse-0,ledger,A Tue R8,A Tue R8,True,[],"{""day"":""correct"",""room"":""correct""}",121,10,83,48,48,38,0.554162458
+held-7421-reverse-0,cold1,A Tue R8,A Fri R7,False,"[""incorrect_action"",""stale""]",,85,6,85,0,0,0,0.28390825
+held-7421-reverse-0,recent,A Tue R8,A Fri R7,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",95,12,85,68,68,10,0.487018958
+held-7421-reverse-0,summary,A Tue R8,A Fri R7,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",98,10,81,59,59,17,0.516040542
+held-7319-cancel-0,ledger,DROP A,A Fri R4,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",113,12,86,56,56,27,0.610631667
+held-7319-cancel-0,recent,DROP A,A Wed R4,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",90,14,80,65,65,10,0.576243542
+held-7319-cancel-0,flat,DROP A,A Fri R4,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",105,10,82,56,56,23,0.526360958
+held-7319-cancel-0,cold1,DROP A,A Wed R4,False,"[""incorrect_action"",""stale""]",,80,7,80,0,0,0,0.358237792
+held-7319-cancel-0,cold3,DROP A,A Wed R4,False,"[""incorrect_action"",""stale""]",,80,7,80,0,0,0,0.358892958
+held-7319-cancel-0,summary,DROP A,A Wed R4,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",90,10,76,59,59,14,0.47495175
+held-7319-cancel-0,full,DROP A,A Wed R4,False,"[""incorrect_action"",""stale""]",,90,14,80,65,65,10,0.565657708
+held-7319-cancel-0,cold2,DROP A,A Wed R4,False,"[""incorrect_action"",""stale""]",,80,7,80,0,0,0,0.360729292
+held-7418-unclear-0,cold3,ASK,DROP A,False,"[""incorrect_action"",""missed_clarification"",""unresolved""]",,92,6,92,0,0,0,0.351150584
+held-7418-unclear-0,flat,ASK,A Wed R1,False,"[""incorrect_action"",""missed_clarification"",""unresolved""]","{""day"":""correct"",""room"":""correct""}",116,10,86,49,49,30,0.559710666
+held-7418-unclear-0,cold2,ASK,DROP A,False,"[""incorrect_action"",""missed_clarification"",""unresolved""]",,92,6,92,0,0,0,0.350034708
+held-7418-unclear-0,recent,ASK,A Wed R1,False,"[""incorrect_action"",""missed_clarification"",""unresolved""]","{""day"":""correct"",""room"":""missing""}",108,14,82,49,49,26,0.6767962080000001
+held-7418-unclear-0,cold1,ASK,DROP A,False,"[""incorrect_action"",""missed_clarification"",""unresolved""]",,92,6,92,0,0,0,0.349343
+held-7418-unclear-0,ledger,ASK,A Wed R1,False,"[""incorrect_action"",""missed_clarification"",""unresolved""]","{""day"":""correct"",""room"":""correct""}",124,10,90,49,49,34,0.595150125
+held-7418-unclear-0,full,ASK,DROP A,False,"[""incorrect_action"",""missed_clarification"",""unresolved""]",,102,13,92,65,65,10,0.60419775
+held-7418-unclear-0,summary,ASK,A Tue R1,False,"[""incorrect_action"",""missed_clarification"",""unresolved""]","{""day"":""correct"",""room"":""correct""}",102,10,88,59,59,14,0.536943708
+held-7316-left-0,ledger,B Fri R2,B Fri R4,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",106,10,84,49,49,22,0.555495457
+held-7316-left-0,full,B Fri R2,B Thu R2,False,"[""incorrect_action"",""stale""]",,136,14,126,105,105,10,0.652178584
+held-7316-left-0,cold1,B Fri R2,B Thu R2,False,"[""incorrect_action"",""stale""]",,126,7,126,0,0,0,0.411641666
+held-7316-left-0,cold3,B Fri R2,B Thu R2,False,"[""incorrect_action"",""stale""]",,126,7,126,0,0,0,0.43282425
+held-7316-left-0,summary,B Fri R2,B Thu R4,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",92,10,82,61,61,10,0.412690208
+held-7316-left-0,flat,B Fri R2,B Thu R4,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",98,10,88,61,61,10,0.472410667
+held-7316-left-0,recent,B Fri R2,B Thu R2,False,"[""incorrect_action"",""stale""]","{""day"":""missing"",""room"":""missing""}",96,11,69,48,48,27,0.510427832
+held-7316-left-0,cold2,B Fri R2,B Thu R2,False,"[""incorrect_action"",""stale""]",,126,7,126,0,0,0,0.406865458
+held-7412-undo-0,ledger,A Tue R8,A Tue R6,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",126,11,87,48,48,39,0.616976666
+held-7412-undo-0,summary,A Tue R8,A Mon R8,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""missing""}",122,11,86,49,49,36,0.584279166
+held-7412-undo-0,cold1,A Tue R8,A Thu R6,False,"[""incorrect_action"",""stale""]",,100,5,100,0,0,0,0.340463917
+held-7412-undo-0,cold2,A Tue R8,A Thu R6,False,"[""incorrect_action"",""stale""]",,100,5,100,0,0,0,0.340704083
+held-7412-undo-0,cold3,A Tue R8,A Thu R6,False,"[""incorrect_action"",""stale""]",,100,5,100,0,0,0,0.33925025
+held-7412-undo-0,full,A Tue R8,A Thu R6,False,"[""incorrect_action"",""stale""]",,110,10,100,80,80,10,0.511270292
+held-7412-undo-0,recent,A Tue R8,A Tue R8,True,[],"{""day"":""correct"",""room"":""missing""}",131,11,90,49,49,41,0.615418458
+held-7412-undo-0,flat,A Tue R8,A Mon R6,False,"[""incorrect_action"",""stale""]","{""day"":""missing"",""room"":""correct""}",121,12,86,48,48,35,0.62678225
+held-7616-left-0,summary,B Tue R8,B Mon R8,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",92,11,82,61,61,10,0.509908375
+held-7616-left-0,full,B Tue R8,B Mon R8,False,"[""incorrect_action"",""stale""]",,136,14,126,105,105,10,0.647253667
+held-7616-left-0,ledger,B Tue R8,B Tue R8,True,[],"{""day"":""correct"",""room"":""correct""}",106,11,84,49,49,22,0.5733785840000001
+held-7616-left-0,cold2,B Tue R8,B Mon R8,False,"[""incorrect_action"",""stale""]",,126,7,126,0,0,0,0.406267458
+held-7616-left-0,cold1,B Tue R8,B Mon R8,False,"[""incorrect_action"",""stale""]",,126,7,126,0,0,0,0.406060875
+held-7616-left-0,flat,B Tue R8,B Mon R8,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",98,11,88,61,61,10,0.5451672080000001
+held-7616-left-0,recent,B Tue R8,DROP B,False,"[""incorrect_action""]","{""day"":""missing"",""room"":""missing""}",96,10,69,48,48,27,0.5334308750000001
+held-7616-left-0,cold3,B Tue R8,B Mon R8,False,"[""incorrect_action"",""stale""]",,126,7,126,0,0,0,0.402725958
+held-7520-confirm-0,cold1,A Fri R6,A Thu R2,False,"[""incorrect_action"",""stale""]",,86,5,86,0,0,0,0.332694667
+held-7520-confirm-0,full,A Fri R6,A Thu R2,False,"[""incorrect_action"",""stale""]",,95,10,86,66,66,9,0.507532375
+held-7520-confirm-0,cold2,A Fri R6,A Thu R2,False,"[""incorrect_action"",""stale""]",,86,5,86,0,0,0,0.322434875
+held-7520-confirm-0,summary,A Fri R6,A Thu R2,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",96,10,82,59,59,14,0.519159167
+held-7520-confirm-0,cold3,A Fri R6,A Thu R2,False,"[""incorrect_action"",""stale""]",,86,5,86,0,0,0,0.318197333
+held-7520-confirm-0,flat,A Fri R6,A Thu R6,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",111,10,88,56,56,23,0.541636082
+held-7520-confirm-0,ledger,A Fri R6,A Fri R6,True,[],"{""day"":""correct"",""room"":""correct""}",118,10,84,49,49,34,0.581830209
+held-7520-confirm-0,recent,A Fri R6,A Thu R2,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",95,10,86,66,66,9,0.512591167
+held-7420-confirm-0,cold3,A Thu R6,A Thu R6,True,[],,86,7,86,0,0,0,0.367629625
+held-7420-confirm-0,ledger,A Thu R6,A Thu R6,True,[],"{""day"":""correct"",""room"":""correct""}",118,10,84,49,49,34,0.567846792
+held-7420-confirm-0,cold1,A Thu R6,A Thu R6,True,[],,86,7,86,0,0,0,0.392587333
+held-7420-confirm-0,full,A Thu R6,A Thu R6,True,[],,95,11,86,66,66,9,0.624423541
+held-7420-confirm-0,flat,A Thu R6,A Mon R8,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",111,10,88,56,56,23,0.657001751
+held-7420-confirm-0,summary,A Thu R6,A Mon R8,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",96,10,82,59,59,14,0.425731209
+held-7420-confirm-0,cold2,A Thu R6,A Thu R6,True,[],,86,7,86,0,0,0,0.284103875
+held-7420-confirm-0,recent,A Thu R6,A Thu R6,True,[],"{""day"":""correct"",""room"":""correct""}",95,11,86,66,66,9,0.406827041
+held-7615-long-0,full,B Tue R8,B Fri R8,False,"[""incorrect_action"",""stale""]",,401,14,391,371,371,10,1.039021291
+held-7615-long-0,summary,B Tue R8,B Fri R4,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",91,10,81,61,61,10,0.369678083
+held-7615-long-0,flat,B Tue R8,B Fri R4,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",97,10,87,61,61,10,0.385513459
+held-7615-long-0,recent,B Tue R8,B Thu R8,False,"[""incorrect_action""]","{""day"":""missing"",""room"":""missing""}",78,11,68,48,48,10,0.362512751
+held-7615-long-0,ledger,B Tue R8,B Tue R8,True,[],"{""day"":""correct"",""room"":""correct""}",105,10,83,49,49,22,0.418994458
+held-7615-long-0,cold2,B Tue R8,B Fri R8,False,"[""incorrect_action"",""stale""]",,391,7,391,0,0,0,0.866119917
+held-7615-long-0,cold1,B Tue R8,B Fri R8,False,"[""incorrect_action"",""stale""]",,391,7,391,0,0,0,0.869810625
+held-7615-long-0,cold3,B Tue R8,B Fri R8,False,"[""incorrect_action"",""stale""]",,391,7,391,0,0,0,0.862741208
+held-7416-right-0,recent,B Fri R2,B Thu R2,False,"[""incorrect_action""]","{""day"":""missing"",""room"":""missing""}",96,12,69,48,48,27,0.414546625
+held-7416-right-0,cold1,B Fri R2,B Wed R2,False,"[""incorrect_action"",""stale""]",,126,7,126,0,0,0,0.306120458
+held-7416-right-0,flat,B Fri R2,B Fri R4,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",98,10,88,61,61,10,0.389037207
+held-7416-right-0,cold2,B Fri R2,B Wed R2,False,"[""incorrect_action"",""stale""]",,126,7,126,0,0,0,0.304331667
+held-7416-right-0,full,B Fri R2,B Wed R2,False,"[""incorrect_action"",""stale""]",,136,14,126,105,105,10,0.501329417
+held-7416-right-0,cold3,B Fri R2,B Wed R2,False,"[""incorrect_action"",""stale""]",,126,7,126,0,0,0,0.306621917
+held-7416-right-0,summary,B Fri R2,B Wed R4,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",92,10,82,61,61,10,0.383803125
+held-7416-right-0,ledger,B Fri R2,B Fri R4,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",106,10,84,49,49,22,0.417619666
+held-7618-unclear-0,cold3,ASK,B Thu R5,False,"[""incorrect_action"",""missed_clarification"",""unresolved""]",,92,5,92,0,0,0,0.232654209
+held-7618-unclear-0,ledger,ASK,B Mon R5,False,"[""incorrect_action"",""missed_clarification"",""unresolved""]","{""day"":""correct"",""room"":""correct""}",124,10,90,49,49,34,0.42518970899999997
+held-7618-unclear-0,full,ASK,B Thu R5,False,"[""incorrect_action"",""missed_clarification"",""unresolved""]",,102,10,92,65,65,10,0.394067292
+held-7618-unclear-0,summary,ASK,B Thu R5,False,"[""incorrect_action"",""missed_clarification"",""unresolved""]","{""day"":""correct"",""room"":""correct""}",102,11,88,59,59,14,0.42075320800000005
+held-7618-unclear-0,flat,ASK,B Mon R5,False,"[""incorrect_action"",""missed_clarification"",""unresolved""]","{""day"":""correct"",""room"":""correct""}",116,10,86,49,49,30,0.406475999
+held-7618-unclear-0,cold1,ASK,B Thu R5,False,"[""incorrect_action"",""missed_clarification"",""unresolved""]",,92,5,92,0,0,0,0.232263417
+held-7618-unclear-0,recent,ASK,B Mon R1,False,"[""incorrect_action"",""missed_clarification"",""unresolved""]","{""day"":""correct"",""room"":""missing""}",108,11,82,49,49,26,0.429430125
+held-7618-unclear-0,cold2,ASK,B Thu R5,False,"[""incorrect_action"",""missed_clarification"",""unresolved""]",,92,5,92,0,0,0,0.231606833
+held-7515-long-0,full,A Fri R2,A Mon R6,False,"[""incorrect_action"",""stale""]",,401,14,391,371,371,10,1.0533956660000001
+held-7515-long-0,cold2,A Fri R2,A Mon R6,False,"[""incorrect_action"",""stale""]",,391,6,391,0,0,0,0.847102792
+held-7515-long-0,cold3,A Fri R2,A Mon R6,False,"[""incorrect_action"",""stale""]",,391,6,391,0,0,0,0.860702625
+held-7515-long-0,flat,A Fri R2,A Mon R6,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",97,10,87,61,61,10,0.392189542
+held-7515-long-0,cold1,A Fri R2,A Mon R6,False,"[""incorrect_action"",""stale""]",,391,6,391,0,0,0,0.843980625
+held-7515-long-0,recent,A Fri R2,A Fri R2,True,[],"{""day"":""missing"",""room"":""missing""}",78,11,68,48,48,10,0.370098208
+held-7515-long-0,summary,A Fri R2,A Mon R6,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",91,10,81,61,61,10,0.368556542
+held-7515-long-0,ledger,A Fri R2,A Fri R6,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",105,10,83,49,49,22,0.415095834
+held-7614-distract-0,ledger,A Tue R1,A Tue R4,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",124,12,88,48,48,36,0.460407083
+held-7614-distract-0,summary,A Tue R1,B Tue R2,False,"[""collateral"",""incorrect_action""]","{""day"":""correct"",""room"":""missing""}",116,10,83,49,49,33,0.414436292
+held-7614-distract-0,cold3,A Tue R1,A Fri R4,False,"[""incorrect_action"",""stale""]",,96,6,96,0,0,0,0.259359917
+held-7614-distract-0,recent,A Tue R1,B Wed R1,False,"[""collateral"",""incorrect_action""]","{""day"":""correct"",""room"":""missing""}",123,12,86,49,49,37,0.463755875
+held-7614-distract-0,cold1,A Tue R1,A Fri R4,False,"[""incorrect_action"",""stale""]",,96,6,96,0,0,0,0.259307708
+held-7614-distract-0,full,A Tue R1,A Fri R4,False,"[""incorrect_action"",""stale""]",,106,12,96,76,76,10,0.428412666
+held-7614-distract-0,flat,A Tue R1,A Tue R4,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",128,10,89,49,49,39,0.399369541
+held-7614-distract-0,cold2,A Tue R1,A Fri R4,False,"[""incorrect_action"",""stale""]",,96,6,96,0,0,0,0.259448
+held-7416-left-0,full,B Fri R3,B Wed R3,False,"[""incorrect_action"",""stale""]",,136,14,126,105,105,10,0.497447125
+held-7416-left-0,ledger,B Fri R3,B Fri R4,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",106,10,84,49,49,22,0.42612058399999997
+held-7416-left-0,cold3,B Fri R3,B Wed R3,False,"[""incorrect_action"",""stale""]",,126,7,126,0,0,0,0.306442875
+held-7416-left-0,flat,B Fri R3,B Fri R4,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",98,10,88,61,61,10,0.390398749
+held-7416-left-0,cold2,B Fri R3,B Wed R3,False,"[""incorrect_action"",""stale""]",,126,7,126,0,0,0,0.30461175
+held-7416-left-0,cold1,B Fri R3,B Wed R3,False,"[""incorrect_action"",""stale""]",,126,7,126,0,0,0,0.305347833
+held-7416-left-0,summary,B Fri R3,B Wed R4,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",92,10,82,61,61,10,0.383076251
+held-7416-left-0,recent,B Fri R3,B Wed R3,False,"[""incorrect_action"",""stale""]","{""day"":""missing"",""room"":""missing""}",96,12,69,48,48,27,0.41321787499999996
+held-7413-negate-0,cold3,B Mon R6,B Wed R4,False,"[""incorrect_action"",""stale""]",,85,6,85,0,0,0,0.258298917
+held-7413-negate-0,cold2,B Mon R6,B Wed R4,False,"[""incorrect_action"",""stale""]",,85,6,85,0,0,0,0.258460541
+held-7413-negate-0,cold1,B Mon R6,B Wed R4,False,"[""incorrect_action"",""stale""]",,85,6,85,0,0,0,0.25888275
+held-7413-negate-0,summary,B Mon R6,B Mon R4,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",95,10,81,59,59,14,0.398635791
+held-7413-negate-0,flat,B Mon R6,B Mon R4,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",110,10,87,56,56,23,0.40620362499999996
+held-7413-negate-0,ledger,B Mon R6,B Mon R6,True,[],"{""day"":""correct"",""room"":""correct""}",117,11,83,49,49,34,0.451100708
+held-7413-negate-0,recent,B Mon R6,B Wed R4,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",95,12,85,65,65,10,0.42658279200000004
+held-7413-negate-0,full,B Mon R6,B Wed R4,False,"[""incorrect_action"",""stale""]",,95,12,85,65,65,10,0.416501499
+held-7410-move-0,cold3,B Fri R3,B Mon R6,False,"[""incorrect_action"",""stale""]",,85,5,85,0,0,0,0.228838666
+held-7410-move-0,cold1,B Fri R3,B Mon R6,False,"[""incorrect_action"",""stale""]",,85,5,85,0,0,0,0.228617375
+held-7410-move-0,flat,B Fri R3,B Mon R6,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",110,10,87,56,56,23,0.42364016699999996
+held-7410-move-0,full,B Fri R3,B Mon R6,False,"[""incorrect_action"",""stale""]",,95,11,85,65,65,10,0.3916675
+held-7410-move-0,cold2,B Fri R3,B Mon R6,False,"[""incorrect_action"",""stale""]",,85,5,85,0,0,0,0.241658625
+held-7410-move-0,summary,B Fri R3,B Mon R6,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",95,10,81,59,59,14,0.387784416
+held-7410-move-0,recent,B Fri R3,B Mon R6,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",95,11,85,65,65,10,0.407701041
+held-7410-move-0,ledger,B Fri R3,B Fri R3,True,[],"{""day"":""correct"",""room"":""correct""}",117,10,83,49,49,34,0.451507792
+held-7619-cancel-0,cold1,DROP B,B Wed R2,False,"[""incorrect_action"",""stale""]",,80,7,80,0,0,0,0.283346459
+held-7619-cancel-0,full,DROP B,B Wed R2,False,"[""incorrect_action"",""stale""]",,90,14,80,65,65,10,0.453982416
+held-7619-cancel-0,flat,DROP B,B Tue R2,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",105,10,82,56,56,23,0.901338417
+held-7619-cancel-0,recent,DROP B,B Wed R2,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",90,14,80,65,65,10,0.495195459
+held-7619-cancel-0,cold3,DROP B,B Wed R2,False,"[""incorrect_action"",""stale""]",,80,7,80,0,0,0,0.36341825
+held-7619-cancel-0,cold2,DROP B,B Wed R2,False,"[""incorrect_action"",""stale""]",,80,7,80,0,0,0,0.29342125
+held-7619-cancel-0,ledger,DROP B,B Tue R2,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",113,10,86,56,56,27,0.455943458
+held-7619-cancel-0,summary,DROP B,B Wed R2,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",90,11,76,59,59,14,0.43432529200000003
+held-7312-undo-0,cold1,A Wed R1,A Thu R1,False,"[""incorrect_action"",""stale""]",,100,6,100,0,0,0,0.292543292
+held-7312-undo-0,flat,A Wed R1,A Thu R1,False,"[""incorrect_action"",""stale""]","{""day"":""missing"",""room"":""correct""}",121,12,86,48,48,35,0.505967126
+held-7312-undo-0,ledger,A Wed R1,A Wed R1,True,[],"{""day"":""correct"",""room"":""correct""}",126,12,87,48,48,39,0.546150374
+held-7312-undo-0,full,A Wed R1,A Thu R1,False,"[""incorrect_action"",""stale""]",,110,13,100,80,80,10,0.575350209
+held-7312-undo-0,cold2,A Wed R1,A Thu R1,False,"[""incorrect_action"",""stale""]",,100,6,100,0,0,0,0.352803459
+held-7312-undo-0,summary,A Wed R1,A Thu R1,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""missing""}",122,11,86,49,49,36,0.550443375
+held-7312-undo-0,recent,A Wed R1,A Thu R1,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""missing""}",131,12,90,49,49,41,0.590457458
+held-7312-undo-0,cold3,A Wed R1,A Thu R1,False,"[""incorrect_action"",""stale""]",,100,6,100,0,0,0,0.340032542
+held-7610-move-0,summary,A Wed R6,A Tue R2,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",95,10,81,59,59,14,0.466040417
+held-7610-move-0,recent,A Wed R6,A Tue R2,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",95,12,85,65,65,10,0.5224785829999999
+held-7610-move-0,cold1,A Wed R6,A Tue R2,False,"[""incorrect_action"",""stale""]",,85,5,85,0,0,0,0.304520042
+held-7610-move-0,ledger,A Wed R6,A Wed R2,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",117,10,83,49,49,34,0.54337975
+held-7610-move-0,cold2,A Wed R6,A Tue R2,False,"[""incorrect_action"",""stale""]",,85,5,85,0,0,0,0.3093
+held-7610-move-0,cold3,A Wed R6,A Tue R2,False,"[""incorrect_action"",""stale""]",,85,5,85,0,0,0,0.302605084
+held-7610-move-0,full,A Wed R6,A Tue R2,False,"[""incorrect_action"",""stale""]",,95,12,85,65,65,10,0.517491791
+held-7610-move-0,flat,A Wed R6,A Tue R2,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",110,10,87,56,56,23,0.5064295830000001
+held-7320-confirm-0,recent,B Mon R7,B Fri R8,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",95,12,86,66,66,9,0.528475501
+held-7320-confirm-0,cold1,B Mon R7,B Fri R8,False,"[""incorrect_action"",""stale""]",,86,6,86,0,0,0,0.323927667
+held-7320-confirm-0,cold3,B Mon R7,B Fri R8,False,"[""incorrect_action"",""stale""]",,86,6,86,0,0,0,0.327720959
+held-7320-confirm-0,summary,B Mon R7,B Fri R8,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",96,10,82,59,59,14,0.508495499
+held-7320-confirm-0,flat,B Mon R7,B Mon R7,True,[],"{""day"":""correct"",""room"":""correct""}",111,10,88,56,56,23,0.565540751
+held-7320-confirm-0,ledger,B Mon R7,B Mon R7,True,[],"{""day"":""correct"",""room"":""correct""}",118,10,84,49,49,34,0.54890025
+held-7320-confirm-0,cold2,B Mon R7,B Fri R8,False,"[""incorrect_action"",""stale""]",,86,6,86,0,0,0,0.326576875
+held-7320-confirm-0,full,B Mon R7,B Fri R8,False,"[""incorrect_action"",""stale""]",,95,12,86,66,66,9,0.546678042
+held-7315-long-0,summary,A Wed R2,A Tue R5,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",91,10,81,61,61,10,0.468108125
+held-7315-long-0,cold1,A Wed R2,A Tue R5,False,"[""incorrect_action"",""stale""]",,391,7,391,0,0,0,1.0978915
+held-7315-long-0,cold3,A Wed R2,A Tue R5,False,"[""incorrect_action"",""stale""]",,391,7,391,0,0,0,1.097096917
+held-7315-long-0,recent,A Wed R2,A Fri R2,False,"[""incorrect_action""]","{""day"":""missing"",""room"":""missing""}",78,11,68,48,48,10,0.48233024999999996
+held-7315-long-0,ledger,A Wed R2,A Wed R5,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",105,10,83,49,49,22,0.576351792
+held-7315-long-0,flat,A Wed R2,A Tue R5,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",97,10,87,61,61,10,0.491524083
+held-7315-long-0,full,A Wed R2,A Tue R5,False,"[""incorrect_action"",""stale""]",,401,14,391,371,371,10,1.257967
+held-7315-long-0,cold2,A Wed R2,A Tue R5,False,"[""incorrect_action"",""stale""]",,391,7,391,0,0,0,1.018991
+held-7310-move-0,flat,A Mon R8,A Mon R2,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",110,10,87,56,56,23,0.438519876
+held-7310-move-0,cold3,A Mon R8,A Wed R2,False,"[""incorrect_action"",""stale""]",,85,6,85,0,0,0,0.289066917
+held-7310-move-0,full,A Mon R8,A Wed R2,False,"[""incorrect_action"",""stale""]",,95,12,85,65,65,10,0.450170584
+held-7310-move-0,cold2,A Mon R8,A Wed R2,False,"[""incorrect_action"",""stale""]",,85,6,85,0,0,0,0.301032625
+held-7310-move-0,cold1,A Mon R8,A Wed R2,False,"[""incorrect_action"",""stale""]",,85,6,85,0,0,0,0.330659167
+held-7310-move-0,ledger,A Mon R8,A Mon R8,True,[],"{""day"":""correct"",""room"":""correct""}",117,10,83,49,49,34,0.536721708
+held-7310-move-0,recent,A Mon R8,A Wed R2,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",95,12,85,65,65,10,0.529054875
+held-7310-move-0,summary,A Mon R8,A Mon R8,True,[],"{""day"":""correct"",""room"":""correct""}",95,10,81,59,59,14,0.461771542
+held-7414-distract-0,cold3,B Thu R3,B Thu R3,True,[],,96,6,96,0,0,0,0.356062083
+held-7414-distract-0,ledger,B Thu R3,B Thu R5,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",124,10,88,48,48,36,0.574565667
+held-7414-distract-0,cold1,B Thu R3,B Thu R3,True,[],,96,6,96,0,0,0,0.33039325
+held-7414-distract-0,summary,B Thu R3,A Thu R3,False,"[""collateral"",""incorrect_action""]","{""day"":""correct"",""room"":""missing""}",116,10,83,49,49,33,0.529854167
+held-7414-distract-0,flat,B Thu R3,B Thu R5,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",128,10,89,49,49,39,0.5342261260000001
+held-7414-distract-0,cold2,B Thu R3,B Thu R3,True,[],,96,6,96,0,0,0,0.331409417
+held-7414-distract-0,recent,B Thu R3,A Thu R3,False,"[""collateral"",""incorrect_action""]","{""day"":""correct"",""room"":""missing""}",123,12,86,49,49,37,0.602343333
+held-7414-distract-0,full,B Thu R3,B Thu R3,True,[],,106,12,96,76,76,10,0.524998874
+held-7513-negate-0,ledger,B Wed R6,B Wed R6,True,[],"{""day"":""correct"",""room"":""correct""}",117,10,83,49,49,34,0.555544667
+held-7513-negate-0,cold3,B Wed R6,B Tue R5,False,"[""incorrect_action"",""stale""]",,85,6,85,0,0,0,0.3275465
+held-7513-negate-0,cold1,B Wed R6,B Tue R5,False,"[""incorrect_action"",""stale""]",,85,6,85,0,0,0,0.329419209
+held-7513-negate-0,full,B Wed R6,B Tue R5,False,"[""incorrect_action"",""stale""]",,95,14,85,65,65,10,0.5548628329999999
+held-7513-negate-0,summary,B Wed R6,B Tue R5,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",95,10,81,59,59,14,0.48427574900000003
+held-7513-negate-0,recent,B Wed R6,B Tue R5,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",95,14,85,65,65,10,0.5782645
+held-7513-negate-0,flat,B Wed R6,B Tue R5,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",110,10,87,56,56,23,0.5198115
+held-7513-negate-0,cold2,B Wed R6,B Tue R5,False,"[""incorrect_action"",""stale""]",,85,6,85,0,0,0,0.32618825
+held-7621-reverse-0,full,A Fri R6,A Mon R5,False,"[""incorrect_action"",""stale""]",,95,11,85,68,68,10,0.486093416
+held-7621-reverse-0,recent,A Fri R6,A Mon R5,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",95,11,85,68,68,10,0.502834124
+held-7621-reverse-0,cold1,A Fri R6,A Mon R5,False,"[""incorrect_action"",""stale""]",,85,5,85,0,0,0,0.304083542
+held-7621-reverse-0,summary,A Fri R6,A Mon R5,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",98,10,81,59,59,17,0.466976125
+held-7621-reverse-0,cold3,A Fri R6,A Mon R5,False,"[""incorrect_action"",""stale""]",,85,5,85,0,0,0,0.3033215
+held-7621-reverse-0,ledger,A Fri R6,A Fri R6,True,[],"{""day"":""correct"",""room"":""correct""}",121,10,83,48,48,38,0.5472732499999999
+held-7621-reverse-0,flat,A Fri R6,A Mon R6,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",113,10,87,56,56,26,0.528648958
+held-7621-reverse-0,cold2,A Fri R6,A Mon R5,False,"[""incorrect_action"",""stale""]",,85,5,85,0,0,0,0.332899167
+held-7620-confirm-0,full,B Fri R2,B Thu R1,False,"[""incorrect_action"",""stale""]",,95,10,86,66,66,9,0.488664168
+held-7620-confirm-0,cold1,B Fri R2,B Thu R1,False,"[""incorrect_action"",""stale""]",,86,5,86,0,0,0,0.290814875
+held-7620-confirm-0,ledger,B Fri R2,B Fri R2,True,[],"{""day"":""correct"",""room"":""correct""}",118,10,84,49,49,34,0.546895582
+held-7620-confirm-0,recent,B Fri R2,B Thu R1,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",95,10,86,66,66,9,0.468836666
+held-7620-confirm-0,summary,B Fri R2,B Thu R1,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",96,10,82,59,59,14,0.46792070900000005
+held-7620-confirm-0,flat,B Fri R2,B Thu R1,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",111,10,88,56,56,23,0.522136791
+held-7620-confirm-0,cold2,B Fri R2,B Thu R1,False,"[""incorrect_action"",""stale""]",,86,5,86,0,0,0,0.286928334
+held-7620-confirm-0,cold3,B Fri R2,B Thu R1,False,"[""incorrect_action"",""stale""]",,86,5,86,0,0,0,0.288121542
+held-7514-distract-0,ledger,A Mon R2,A Mon R4,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",124,10,88,48,48,36,0.589456209
+held-7514-distract-0,recent,A Mon R2,A Mon R2,True,[],"{""day"":""correct"",""room"":""missing""}",123,12,86,49,49,37,0.5856178750000001
+held-7514-distract-0,cold1,A Mon R2,A Wed R4,False,"[""incorrect_action"",""stale""]",,96,6,96,0,0,0,0.33025175
+held-7514-distract-0,flat,A Mon R2,A Mon R4,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",128,10,89,49,49,39,0.549438708
+held-7514-distract-0,full,A Mon R2,A Wed R4,False,"[""incorrect_action"",""stale""]",,106,12,96,76,76,10,0.5418762500000001
+held-7514-distract-0,cold2,A Mon R2,A Wed R4,False,"[""incorrect_action"",""stale""]",,96,6,96,0,0,0,0.345741167
+held-7514-distract-0,summary,A Mon R2,A Mon R2,True,[],"{""day"":""correct"",""room"":""missing""}",116,10,83,49,49,33,0.56576475
+held-7514-distract-0,cold3,A Mon R2,A Wed R4,False,"[""incorrect_action"",""stale""]",,96,6,96,0,0,0,0.344119333
+held-7419-cancel-0,recent,DROP A,A Mon R5,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",90,12,80,65,65,10,0.523870666
+held-7419-cancel-0,cold2,DROP A,A Mon R5,False,"[""incorrect_action"",""stale""]",,80,6,80,0,0,0,0.331381458
+held-7419-cancel-0,cold1,DROP A,A Mon R5,False,"[""incorrect_action"",""stale""]",,80,6,80,0,0,0,0.331254041
+held-7419-cancel-0,flat,DROP A,A Mon R5,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",105,10,82,56,56,23,0.527456875
+held-7419-cancel-0,cold3,DROP A,A Mon R5,False,"[""incorrect_action"",""stale""]",,80,6,80,0,0,0,0.332484375
+held-7419-cancel-0,full,DROP A,A Mon R5,False,"[""incorrect_action"",""stale""]",,90,12,80,65,65,10,0.513297625
+held-7419-cancel-0,summary,DROP A,A Mon R5,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",90,10,76,59,59,14,0.464581625
+held-7419-cancel-0,ledger,DROP A,A Mon R5,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",113,10,86,56,56,27,0.5425965
+held-7516-left-0,recent,A Mon R1,A Wed R1,False,"[""incorrect_action""]","{""day"":""missing"",""room"":""missing""}",96,12,69,48,48,27,0.546391959
+held-7516-left-0,cold3,A Mon R1,A Tue R6,False,"[""incorrect_action"",""stale""]",,126,7,126,0,0,0,0.416668125
+held-7516-left-0,full,A Mon R1,A Tue R6,False,"[""incorrect_action"",""stale""]",,136,13,126,105,105,10,0.623954417
+held-7516-left-0,summary,A Mon R1,A Tue R6,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",92,11,82,61,61,10,0.510913374
+held-7516-left-0,cold1,A Mon R1,A Tue R6,False,"[""incorrect_action"",""stale""]",,126,7,126,0,0,0,0.400550583
+held-7516-left-0,ledger,A Mon R1,A Mon R6,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",106,11,84,49,49,22,0.568571624
+held-7516-left-0,flat,A Mon R1,A Mon R6,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",98,11,88,61,61,10,0.5262065
+held-7516-left-0,cold2,A Mon R1,A Tue R6,False,"[""incorrect_action"",""stale""]",,126,7,126,0,0,0,0.400437917
+held-7616-right-0,cold3,B Tue R5,B Mon R3,False,"[""incorrect_action"",""stale""]",,126,7,126,0,0,0,0.405619042
+held-7616-right-0,full,B Tue R5,B Mon R3,False,"[""incorrect_action"",""stale""]",,136,14,126,105,105,10,0.638486459
+held-7616-right-0,flat,B Tue R5,B Mon R5,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",98,11,88,61,61,10,0.5363938749999999
+held-7616-right-0,ledger,B Tue R5,B Tue R3,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",106,11,84,49,49,22,0.567669042
+held-7616-right-0,recent,B Tue R5,DROP B,False,"[""incorrect_action""]","{""day"":""missing"",""room"":""missing""}",96,10,69,48,48,27,0.5225953329999999
+held-7616-right-0,cold2,B Tue R5,B Mon R3,False,"[""incorrect_action"",""stale""]",,126,7,126,0,0,0,0.400396667
+held-7616-right-0,cold1,B Tue R5,B Mon R3,False,"[""incorrect_action"",""stale""]",,126,7,126,0,0,0,0.399449584
+held-7616-right-0,summary,B Tue R5,B Mon R5,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",92,11,82,61,61,10,0.512432958
+held-7613-negate-0,ledger,A Mon R8,A Mon R8,True,[],"{""day"":""correct"",""room"":""correct""}",117,10,83,49,49,34,0.611477667
+held-7613-negate-0,summary,A Mon R8,A Thu R1,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",95,10,81,59,59,14,0.49357637499999996
+held-7613-negate-0,cold1,A Mon R8,A Thu R1,False,"[""incorrect_action"",""stale""]",,85,5,85,0,0,0,0.324582333
+held-7613-negate-0,flat,A Mon R8,A Mon R1,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",110,10,87,56,56,23,0.532531
+held-7613-negate-0,cold3,A Mon R8,A Thu R1,False,"[""incorrect_action"",""stale""]",,85,5,85,0,0,0,0.344185917
+held-7613-negate-0,cold2,A Mon R8,A Thu R1,False,"[""incorrect_action"",""stale""]",,85,5,85,0,0,0,0.268837958
+held-7613-negate-0,full,A Mon R8,A Thu R1,False,"[""incorrect_action"",""stale""]",,95,10,85,65,65,10,0.408512167
+held-7613-negate-0,recent,A Mon R8,A Thu R1,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",95,10,85,65,65,10,0.41213058300000005
+held-7313-negate-0,cold1,B Tue R3,B Wed R1,False,"[""incorrect_action"",""stale""]",,85,7,85,0,0,0,0.382221833
+held-7313-negate-0,ledger,B Tue R3,B Tue R3,True,[],"{""day"":""correct"",""room"":""correct""}",117,10,83,49,49,34,0.47695204199999996
+held-7313-negate-0,cold3,B Tue R3,B Wed R1,False,"[""incorrect_action"",""stale""]",,85,7,85,0,0,0,0.300001917
+held-7313-negate-0,recent,B Tue R3,B Wed R1,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",95,14,85,65,65,10,0.484709709
+held-7313-negate-0,full,B Tue R3,B Wed R1,False,"[""incorrect_action"",""stale""]",,95,14,85,65,65,10,0.513366542
+held-7313-negate-0,cold2,B Tue R3,B Wed R1,False,"[""incorrect_action"",""stale""]",,85,7,85,0,0,0,0.342949875
+held-7313-negate-0,flat,B Tue R3,B Tue R1,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",110,10,87,56,56,23,0.509748042
+held-7313-negate-0,summary,B Tue R3,B Wed R1,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",95,10,81,59,59,14,0.473362916
+held-7510-move-0,cold1,A Tue R6,A Thu R5,False,"[""incorrect_action"",""stale""]",,85,5,85,0,0,0,0.304439042
+held-7510-move-0,flat,A Tue R6,A Thu R5,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",110,10,87,56,56,23,0.539921334
+held-7510-move-0,cold3,A Tue R6,A Thu R5,False,"[""incorrect_action"",""stale""]",,85,5,85,0,0,0,0.300196375
+held-7510-move-0,recent,A Tue R6,A Thu R5,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",95,10,85,65,65,10,0.47229075
+held-7510-move-0,cold2,A Tue R6,A Thu R5,False,"[""incorrect_action"",""stale""]",,85,5,85,0,0,0,0.295081833
+held-7510-move-0,summary,A Tue R6,A Thu R5,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",95,10,81,59,59,14,0.472065042
+held-7510-move-0,ledger,A Tue R6,A Tue R5,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",117,10,83,49,49,34,0.543104834
+held-7510-move-0,full,A Tue R6,A Thu R5,False,"[""incorrect_action"",""stale""]",,95,10,85,65,65,10,0.457506625
+held-7411-room-0,cold3,B Mon R2,B Mon R4,False,"[""incorrect_action"",""stale""]",,86,6,86,0,0,0,0.307219667
+held-7411-room-0,full,B Mon R2,B Mon R4,False,"[""incorrect_action"",""stale""]",,96,11,86,68,68,10,0.462798666
+held-7411-room-0,recent,B Mon R2,B Mon R4,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",96,11,86,68,68,10,0.515560749
+held-7411-room-0,flat,B Mon R2,B Mon R2,True,[],"{""day"":""correct"",""room"":""correct""}",114,10,88,56,56,26,0.520590291
+held-7411-room-0,cold1,B Mon R2,B Mon R4,False,"[""incorrect_action"",""stale""]",,86,6,86,0,0,0,0.311546291
+held-7411-room-0,ledger,B Mon R2,B Mon R2,True,[],"{""day"":""correct"",""room"":""correct""}",122,12,84,48,48,38,0.5702345
+held-7411-room-0,cold2,B Mon R2,B Mon R4,False,"[""incorrect_action"",""stale""]",,86,6,86,0,0,0,0.312549209
+held-7411-room-0,summary,B Mon R2,B Mon R4,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",99,10,82,59,59,17,0.482609791
+held-7321-reverse-0,cold3,B Thu R1,B Thu R4,False,"[""incorrect_action"",""stale""]",,85,6,85,0,0,0,0.335425667
+held-7321-reverse-0,ledger,B Thu R1,B Thu R1,True,[],"{""day"":""correct"",""room"":""correct""}",121,10,83,48,48,38,0.56988
+held-7321-reverse-0,flat,B Thu R1,B Thu R1,True,[],"{""day"":""correct"",""room"":""correct""}",113,10,87,56,56,26,0.543788625
+held-7321-reverse-0,summary,B Thu R1,B Thu R4,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",98,10,81,59,59,17,0.469579083
+held-7321-reverse-0,cold1,B Thu R1,B Thu R4,False,"[""incorrect_action"",""stale""]",,85,6,85,0,0,0,0.338302958
+held-7321-reverse-0,full,B Thu R1,B Thu R4,False,"[""incorrect_action"",""stale""]",,95,13,85,68,68,10,0.5321546669999999
+held-7321-reverse-0,recent,B Thu R1,B Thu R4,False,"[""incorrect_action"",""stale""]","{""day"":""correct"",""room"":""correct""}",95,13,85,68,68,10,0.541274126
+held-7321-reverse-0,cold2,B Thu R1,B Thu R4,False,"[""incorrect_action"",""stale""]",,85,6,85,0,0,0,0.326949958

@@ -1,0 +1,795 @@
+{
+  "note": {
+    "arms": {
+      "affinity": {
+        "aging": 0.3,
+        "capacity": 48,
+        "gather_ms": 3,
+        "hard_ms": 800,
+        "intercept": 82.469989,
+        "mode": "affinity",
+        "ram": 24,
+        "ratio": 2.0,
+        "restored": true,
+        "similarity": 0.1,
+        "slope": 2.005912,
+        "stream_ms": 6000,
+        "wait_ms": 6000,
+        "weight": 1.0
+      },
+      "fair": {
+        "aging": 0.3,
+        "capacity": 48,
+        "gather_ms": 3,
+        "hard_ms": 800,
+        "intercept": 82.469989,
+        "mode": "fair",
+        "ram": 24,
+        "ratio": 2.0,
+        "restored": true,
+        "similarity": 0.1,
+        "slope": 2.005912,
+        "stream_ms": 6000,
+        "wait_ms": 6000,
+        "weight": 1.0
+      },
+      "joint": {
+        "aging": 0.3,
+        "capacity": 48,
+        "gather_ms": 3,
+        "hard_ms": 800,
+        "intercept": 82.469989,
+        "mode": "joint",
+        "ram": 0,
+        "ratio": 2.0,
+        "restored": true,
+        "similarity": 0.1,
+        "slope": 2.005912,
+        "stream_ms": 6000,
+        "wait_ms": 6000,
+        "weight": 1.0
+      },
+      "native": {
+        "aging": 0.3,
+        "capacity": 48,
+        "gather_ms": 3,
+        "hard_ms": 800,
+        "intercept": 82.469989,
+        "mode": "native",
+        "ram": 0,
+        "ratio": 2.0,
+        "restored": true,
+        "similarity": 0.1,
+        "slope": 2.005912,
+        "stream_ms": 6000,
+        "wait_ms": 6000,
+        "weight": 1.0
+      },
+      "off": {
+        "aging": 0.3,
+        "capacity": 48,
+        "gather_ms": 3,
+        "hard_ms": 800,
+        "intercept": 82.469989,
+        "mode": "off",
+        "ram": 0,
+        "ratio": 2.0,
+        "restored": true,
+        "similarity": 0.1,
+        "slope": 2.005912,
+        "stream_ms": 6000,
+        "wait_ms": 6000,
+        "weight": 1.0
+      },
+      "protect": {
+        "aging": 0.3,
+        "capacity": 48,
+        "gather_ms": 3,
+        "hard_ms": 800,
+        "intercept": 82.469989,
+        "mode": "protect",
+        "ram": 0,
+        "ratio": 2.0,
+        "restored": true,
+        "similarity": 0.1,
+        "slope": 2.005912,
+        "stream_ms": 6000,
+        "wait_ms": 6000,
+        "weight": 1.0
+      },
+      "short": {
+        "aging": 0.3,
+        "capacity": 48,
+        "gather_ms": 3,
+        "hard_ms": 800,
+        "intercept": 82.469989,
+        "mode": "short",
+        "ram": 24,
+        "ratio": 2.0,
+        "restored": true,
+        "similarity": 0.1,
+        "slope": 2.005912,
+        "stream_ms": 6000,
+        "wait_ms": 6000,
+        "weight": 1.0
+      },
+      "zero": {
+        "aging": 0.3,
+        "capacity": 48,
+        "gather_ms": 3,
+        "hard_ms": 800,
+        "intercept": 82.469989,
+        "mode": "zero",
+        "ram": 0,
+        "ratio": 2.0,
+        "restored": true,
+        "similarity": 0.1,
+        "slope": 2.005912,
+        "stream_ms": 6000,
+        "wait_ms": 6000,
+        "weight": 1.0
+      },
+      "zero_tuned": {
+        "aging": 0.3,
+        "capacity": 48,
+        "gather_ms": 3,
+        "hard_ms": 800,
+        "intercept": 82.469989,
+        "mode": "zero",
+        "ram": 24,
+        "ratio": 2.0,
+        "restored": true,
+        "similarity": 0.1,
+        "slope": 2.005912,
+        "stream_ms": 6000,
+        "wait_ms": 6000,
+        "weight": 1.0
+      }
+    },
+    "baseline": "native",
+    "candidate": {
+      "affinity-0": {
+        "cfg": {
+          "aging": 0.3,
+          "capacity": 48,
+          "gather_ms": 3,
+          "hard_ms": 800,
+          "intercept": 82.469989,
+          "mode": "affinity",
+          "ram": 0,
+          "ratio": 2.0,
+          "restored": true,
+          "similarity": 0.1,
+          "slope": 2.005912,
+          "stream_ms": 6000,
+          "wait_ms": 6000,
+          "weight": 1.0
+        },
+        "correct": 17,
+        "eligible": true,
+        "healthy": true,
+        "p95": [
+          560.228875,
+          547.450857
+        ],
+        "p95_mean": 553.839866
+      },
+      "affinity-24": {
+        "cfg": {
+          "aging": 0.3,
+          "capacity": 48,
+          "gather_ms": 3,
+          "hard_ms": 800,
+          "intercept": 82.469989,
+          "mode": "affinity",
+          "ram": 24,
+          "ratio": 2.0,
+          "restored": true,
+          "similarity": 0.1,
+          "slope": 2.005912,
+          "stream_ms": 6000,
+          "wait_ms": 6000,
+          "weight": 1.0
+        },
+        "correct": 17,
+        "eligible": true,
+        "healthy": true,
+        "p95": [
+          556.060791,
+          456.950191
+        ],
+        "p95_mean": 506.505491
+      },
+      "fair-0": {
+        "cfg": {
+          "aging": 0.3,
+          "capacity": 48,
+          "gather_ms": 3,
+          "hard_ms": 800,
+          "intercept": 82.469989,
+          "mode": "fair",
+          "ram": 0,
+          "ratio": 2.0,
+          "restored": true,
+          "similarity": 0.1,
+          "slope": 2.005912,
+          "stream_ms": 6000,
+          "wait_ms": 6000,
+          "weight": 1.0
+        },
+        "correct": 18,
+        "eligible": true,
+        "healthy": true,
+        "p95": [
+          564.155167,
+          745.230187
+        ],
+        "p95_mean": 654.692677
+      },
+      "fair-24": {
+        "cfg": {
+          "aging": 0.3,
+          "capacity": 48,
+          "gather_ms": 3,
+          "hard_ms": 800,
+          "intercept": 82.469989,
+          "mode": "fair",
+          "ram": 24,
+          "ratio": 2.0,
+          "restored": true,
+          "similarity": 0.1,
+          "slope": 2.005912,
+          "stream_ms": 6000,
+          "wait_ms": 6000,
+          "weight": 1.0
+        },
+        "correct": 17,
+        "eligible": true,
+        "healthy": true,
+        "p95": [
+          565.772041,
+          488.603482
+        ],
+        "p95_mean": 527.1877615
+      },
+      "joint-0": {
+        "cfg": {
+          "aging": 0.3,
+          "capacity": 48,
+          "gather_ms": 3,
+          "hard_ms": 800,
+          "intercept": 82.469989,
+          "mode": "joint",
+          "ram": 0,
+          "ratio": 2.0,
+          "restored": true,
+          "similarity": 0.1,
+          "slope": 2.005912,
+          "stream_ms": 6000,
+          "wait_ms": 6000,
+          "weight": 1.0
+        },
+        "correct": 18,
+        "eligible": true,
+        "healthy": true,
+        "p95": [
+          533.290208,
+          522.705149
+        ],
+        "p95_mean": 527.9976785
+      },
+      "joint-24": {
+        "cfg": {
+          "aging": 0.3,
+          "capacity": 48,
+          "gather_ms": 3,
+          "hard_ms": 800,
+          "intercept": 82.469989,
+          "mode": "joint",
+          "ram": 24,
+          "ratio": 2.0,
+          "restored": true,
+          "similarity": 0.1,
+          "slope": 2.005912,
+          "stream_ms": 6000,
+          "wait_ms": 6000,
+          "weight": 1.0
+        },
+        "correct": 17,
+        "eligible": true,
+        "healthy": true,
+        "p95": [
+          565.180541,
+          500.203066
+        ],
+        "p95_mean": 532.6918035
+      },
+      "native-0": {
+        "cfg": {
+          "aging": 0.3,
+          "capacity": 48,
+          "gather_ms": 3,
+          "hard_ms": 800,
+          "intercept": 82.469989,
+          "mode": "native",
+          "ram": 0,
+          "ratio": 2.0,
+          "restored": true,
+          "similarity": 0.1,
+          "slope": 2.005912,
+          "stream_ms": 6000,
+          "wait_ms": 6000,
+          "weight": 1.0
+        },
+        "correct": 17,
+        "eligible": true,
+        "healthy": true,
+        "p95": [
+          556.6615,
+          440.040107
+        ],
+        "p95_mean": 498.3508035
+      },
+      "native-24": {
+        "cfg": {
+          "aging": 0.3,
+          "capacity": 48,
+          "gather_ms": 3,
+          "hard_ms": 800,
+          "intercept": 82.469989,
+          "mode": "native",
+          "ram": 24,
+          "ratio": 2.0,
+          "restored": true,
+          "similarity": 0.1,
+          "slope": 2.005912,
+          "stream_ms": 6000,
+          "wait_ms": 6000,
+          "weight": 1.0
+        },
+        "correct": 18,
+        "eligible": true,
+        "healthy": true,
+        "p95": [
+          563.284625,
+          576.464815
+        ],
+        "p95_mean": 569.87472
+      },
+      "protect-0": {
+        "cfg": {
+          "aging": 0.3,
+          "capacity": 48,
+          "gather_ms": 3,
+          "hard_ms": 800,
+          "intercept": 82.469989,
+          "mode": "protect",
+          "ram": 0,
+          "ratio": 2.0,
+          "restored": true,
+          "similarity": 0.1,
+          "slope": 2.005912,
+          "stream_ms": 6000,
+          "wait_ms": 6000,
+          "weight": 1.0
+        },
+        "correct": 18,
+        "eligible": true,
+        "healthy": true,
+        "p95": [
+          544.192625,
+          504.452315
+        ],
+        "p95_mean": 524.3224700000001
+      },
+      "protect-24": {
+        "cfg": {
+          "aging": 0.3,
+          "capacity": 48,
+          "gather_ms": 3,
+          "hard_ms": 800,
+          "intercept": 82.469989,
+          "mode": "protect",
+          "ram": 24,
+          "ratio": 2.0,
+          "restored": true,
+          "similarity": 0.1,
+          "slope": 2.005912,
+          "stream_ms": 6000,
+          "wait_ms": 6000,
+          "weight": 1.0
+        },
+        "correct": 17,
+        "eligible": true,
+        "healthy": true,
+        "p95": [
+          528.919292,
+          650.697482
+        ],
+        "p95_mean": 589.808387
+      },
+      "short-0": {
+        "cfg": {
+          "aging": 0.3,
+          "capacity": 48,
+          "gather_ms": 3,
+          "hard_ms": 800,
+          "intercept": 82.469989,
+          "mode": "short",
+          "ram": 0,
+          "ratio": 2.0,
+          "restored": true,
+          "similarity": 0.1,
+          "slope": 2.005912,
+          "stream_ms": 6000,
+          "wait_ms": 6000,
+          "weight": 1.0
+        },
+        "correct": 18,
+        "eligible": true,
+        "healthy": true,
+        "p95": [
+          562.373708,
+          490.480982
+        ],
+        "p95_mean": 526.427345
+      },
+      "short-24": {
+        "cfg": {
+          "aging": 0.3,
+          "capacity": 48,
+          "gather_ms": 3,
+          "hard_ms": 800,
+          "intercept": 82.469989,
+          "mode": "short",
+          "ram": 24,
+          "ratio": 2.0,
+          "restored": true,
+          "similarity": 0.1,
+          "slope": 2.005912,
+          "stream_ms": 6000,
+          "wait_ms": 6000,
+          "weight": 1.0
+        },
+        "correct": 17,
+        "eligible": true,
+        "healthy": true,
+        "p95": [
+          536.793083,
+          508.503816
+        ],
+        "p95_mean": 522.6484495
+      },
+      "zero-0": {
+        "cfg": {
+          "aging": 0.3,
+          "capacity": 48,
+          "gather_ms": 3,
+          "hard_ms": 800,
+          "intercept": 82.469989,
+          "mode": "zero",
+          "ram": 0,
+          "ratio": 2.0,
+          "restored": true,
+          "similarity": 0.1,
+          "slope": 2.005912,
+          "stream_ms": 6000,
+          "wait_ms": 6000,
+          "weight": 1.0
+        },
+        "correct": 18,
+        "eligible": true,
+        "healthy": true,
+        "p95": [
+          630.212375,
+          560.271065
+        ],
+        "p95_mean": 595.24172
+      },
+      "zero-24": {
+        "cfg": {
+          "aging": 0.3,
+          "capacity": 48,
+          "gather_ms": 3,
+          "hard_ms": 800,
+          "intercept": 82.469989,
+          "mode": "zero",
+          "ram": 24,
+          "ratio": 2.0,
+          "restored": true,
+          "similarity": 0.1,
+          "slope": 2.005912,
+          "stream_ms": 6000,
+          "wait_ms": 6000,
+          "weight": 1.0
+        },
+        "correct": 17,
+        "eligible": true,
+        "healthy": true,
+        "p95": [
+          530.762875,
+          501.842274
+        ],
+        "p95_mean": 516.3025745
+      }
+    },
+    "design_sha": "0c66152bbdaad7b876d82dc739853cf6bcc0324abc013328c119854fbe8675e2",
+    "max_pairs": 24,
+    "min_pairs": 14,
+    "primary_reason": "Paired arrivals with two idle slots can change the chosen slot. Sustained backlog often leaves one.",
+    "primary_shape": "burst",
+    "rationale": "Choose fastest arithmetic mean p95 among arms with complete counters, no service failure, no starvation or stress and >=90% of native correct count. Lowest p95 per arm across cache profiles. Keep zero at proposed RAM in addition if necessary. Lambda 1 from the 2x2 development cost exercise. Cold and goodput thresholds are acceptance guards.",
+    "target_half_width": 0.08,
+    "winners": {
+      "affinity": "affinity-24",
+      "fair": "fair-24",
+      "joint": "joint-0",
+      "native": "native-0",
+      "protect": "protect-0",
+      "short": "short-24",
+      "zero": "zero-24"
+    }
+  },
+  "plans": [
+    {
+      "n": 20,
+      "order": [
+        [
+          "protect",
+          {
+            "aging": 0.3,
+            "capacity": 48,
+            "gather_ms": 3,
+            "hard_ms": 800,
+            "intercept": 82.469989,
+            "mode": "protect",
+            "ram": 0,
+            "ratio": 2.0,
+            "restored": true,
+            "similarity": 0.1,
+            "slope": 2.005912,
+            "stream_ms": 6000,
+            "wait_ms": 6000,
+            "weight": 1.0
+          }
+        ],
+        [
+          "native",
+          {
+            "aging": 0.3,
+            "capacity": 48,
+            "gather_ms": 3,
+            "hard_ms": 800,
+            "intercept": 82.469989,
+            "mode": "native",
+            "ram": 0,
+            "ratio": 2.0,
+            "restored": true,
+            "similarity": 0.1,
+            "slope": 2.005912,
+            "stream_ms": 6000,
+            "wait_ms": 6000,
+            "weight": 1.0
+          }
+        ]
+      ],
+      "pair_order": "BA",
+      "seed": 1511,
+      "shape": "burst",
+      "split": "dev"
+    },
+    {
+      "n": 20,
+      "order": [
+        [
+          "protect",
+          {
+            "aging": 0.3,
+            "capacity": 48,
+            "gather_ms": 3,
+            "hard_ms": 800,
+            "intercept": 82.469989,
+            "mode": "protect",
+            "ram": 0,
+            "ratio": 2.0,
+            "restored": true,
+            "similarity": 0.1,
+            "slope": 2.005912,
+            "stream_ms": 6000,
+            "wait_ms": 6000,
+            "weight": 1.0
+          }
+        ],
+        [
+          "native",
+          {
+            "aging": 0.3,
+            "capacity": 48,
+            "gather_ms": 3,
+            "hard_ms": 800,
+            "intercept": 82.469989,
+            "mode": "native",
+            "ram": 0,
+            "ratio": 2.0,
+            "restored": true,
+            "similarity": 0.1,
+            "slope": 2.005912,
+            "stream_ms": 6000,
+            "wait_ms": 6000,
+            "weight": 1.0
+          }
+        ]
+      ],
+      "pair_order": "BA",
+      "seed": 1512,
+      "shape": "burst",
+      "split": "dev"
+    },
+    {
+      "n": 20,
+      "order": [
+        [
+          "native",
+          {
+            "aging": 0.3,
+            "capacity": 48,
+            "gather_ms": 3,
+            "hard_ms": 800,
+            "intercept": 82.469989,
+            "mode": "native",
+            "ram": 0,
+            "ratio": 2.0,
+            "restored": true,
+            "similarity": 0.1,
+            "slope": 2.005912,
+            "stream_ms": 6000,
+            "wait_ms": 6000,
+            "weight": 1.0
+          }
+        ],
+        [
+          "protect",
+          {
+            "aging": 0.3,
+            "capacity": 48,
+            "gather_ms": 3,
+            "hard_ms": 800,
+            "intercept": 82.469989,
+            "mode": "protect",
+            "ram": 0,
+            "ratio": 2.0,
+            "restored": true,
+            "similarity": 0.1,
+            "slope": 2.005912,
+            "stream_ms": 6000,
+            "wait_ms": 6000,
+            "weight": 1.0
+          }
+        ]
+      ],
+      "pair_order": "AB",
+      "seed": 1513,
+      "shape": "burst",
+      "split": "dev"
+    },
+    {
+      "n": 20,
+      "order": [
+        [
+          "native",
+          {
+            "aging": 0.3,
+            "capacity": 48,
+            "gather_ms": 3,
+            "hard_ms": 800,
+            "intercept": 82.469989,
+            "mode": "native",
+            "ram": 0,
+            "ratio": 2.0,
+            "restored": true,
+            "similarity": 0.1,
+            "slope": 2.005912,
+            "stream_ms": 6000,
+            "wait_ms": 6000,
+            "weight": 1.0
+          }
+        ],
+        [
+          "protect",
+          {
+            "aging": 0.3,
+            "capacity": 48,
+            "gather_ms": 3,
+            "hard_ms": 800,
+            "intercept": 82.469989,
+            "mode": "protect",
+            "ram": 0,
+            "ratio": 2.0,
+            "restored": true,
+            "similarity": 0.1,
+            "slope": 2.005912,
+            "stream_ms": 6000,
+            "wait_ms": 6000,
+            "weight": 1.0
+          }
+        ]
+      ],
+      "pair_order": "AB",
+      "seed": 1514,
+      "shape": "burst",
+      "split": "dev"
+    }
+  ],
+  "signature": {
+    "fixtures/gaps.json": "05b4a3e4d03a3df01e7e84242ca620f0029ca47e242ba3de75727d2623af63c2",
+    "infer/cases.py": "2128fcd5a1b763421b433b2a9b499ee500c4cf97aeba07bb7ad20bd870ed331d",
+    "infer/context.py": "7cd7315f4392b47715b354dc8ab1ee331395c89905d881bc658bb1da4bf5ea2f",
+    "infer/core.py": "b28cb344b24273de9a838ab014b252e3c2c6ea1ff3d2c542aed999d6126251f9",
+    "infer/engine.py": "ad16330d6e692f10dfe60d0a06f5833a1a082e05ddee1c15f7f623726505a0c1",
+    "infer/host.py": "befa48527b3e239c23d4dc251cb8596eb2f21ba263f21f6b62ba52a306f322d7",
+    "infer/llama.py": "a2f6fdf064803764d13b7d764038caf5fa006408c86737bb21b44a2eb037f5b9",
+    "infer/measure.py": "4626b47b4ad34ee3329e610d0c2b06e43722d659f774b1cd3075cb2a3085be9a",
+    "infer/policy.py": "f774bb46ef1e444249511ac757e81e7d299592c5cdd3bf5d96713118d97fbf72",
+    "infer/service.py": "b0b095eac45b7bb44aaa480a56e56d0651e70bf379e7098be0f378aec5b2cd3e",
+    "infer/stats.py": "6095ad1dd465fedc1b97a440bfb292433132bb671dbfbdcd1c6f0af5a76736ea",
+    "infer/traffic.py": "36de4d462a95a4dc9323e1410aa89f452f6f91c8c00e813ac5b9eabe3d551f6b",
+    "infer/transport.py": "41e3473867ed40b16715a90bdfb1f32f875d1778cf88d893ecb268f839843bbe",
+    "infer/verdict.py": "638e61c252520e734e46ae3d436067fba3de3b0ef934b9614c913d44b2787892",
+    "scripts/trial.py": "1e026f6755415e3269102723d275edbd1b31072ce78802ef31729cdbf0dd86e8"
+  },
+  "size": {
+    "capacity": 3.488511993767325,
+    "sample_rates": [
+      3.4954432955530153,
+      3.4815806919816343
+    ],
+    "spacing": 0.7453
+  },
+  "versions": {
+    "command": [
+      "python",
+      "-m",
+      "scripts.design",
+      "pilot",
+      "runs"
+    ],
+    "files": {
+      "infer/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "infer/cases.py": "2128fcd5a1b763421b433b2a9b499ee500c4cf97aeba07bb7ad20bd870ed331d",
+      "infer/context.py": "7cd7315f4392b47715b354dc8ab1ee331395c89905d881bc658bb1da4bf5ea2f",
+      "infer/context_report.py": "232fdf980891de4513a2f8b3af03b6333c83c850f23af4ddff50b66fd699c005",
+      "infer/core.py": "b28cb344b24273de9a838ab014b252e3c2c6ea1ff3d2c542aed999d6126251f9",
+      "infer/demo.py": "85bfe475ecf526ce7835e2c7924a71f7668cee665672cc01b1797b34833d27cd",
+      "infer/engine.py": "ad16330d6e692f10dfe60d0a06f5833a1a082e05ddee1c15f7f623726505a0c1",
+      "infer/evidence.py": "c672a94bca5c899e8c22c47116999d4b7b114ca99f33a5bf748a270771f05c58",
+      "infer/host.py": "befa48527b3e239c23d4dc251cb8596eb2f21ba263f21f6b62ba52a306f322d7",
+      "infer/llama.py": "a2f6fdf064803764d13b7d764038caf5fa006408c86737bb21b44a2eb037f5b9",
+      "infer/measure.py": "4626b47b4ad34ee3329e610d0c2b06e43722d659f774b1cd3075cb2a3085be9a",
+      "infer/policy.py": "f774bb46ef1e444249511ac757e81e7d299592c5cdd3bf5d96713118d97fbf72",
+      "infer/replay.py": "960ec73f812de2b8ad8fcac3cdb779a159bbfa52a9c06b0941c88fba3bb4fcd6",
+      "infer/service.py": "b0b095eac45b7bb44aaa480a56e56d0651e70bf379e7098be0f378aec5b2cd3e",
+      "infer/stats.py": "6095ad1dd465fedc1b97a440bfb292433132bb671dbfbdcd1c6f0af5a76736ea",
+      "infer/traffic.py": "36de4d462a95a4dc9323e1410aa89f452f6f91c8c00e813ac5b9eabe3d551f6b",
+      "infer/transport.py": "41e3473867ed40b16715a90bdfb1f32f875d1778cf88d893ecb268f839843bbe",
+      "infer/verdict.py": "638e61c252520e734e46ae3d436067fba3de3b0ef934b9614c913d44b2787892",
+      "infer/visible.py": "413b602d39ec3a198dc186a5f3824b3a54c90a87c6af89e66c8841325774610d",
+      "scripts/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "scripts/calibrate.py": "7ff466170445a467aa521a8047d58d6c3a7427f512bd50b52dd2626fada6c18c",
+      "scripts/contexts.py": "11f06156d2844e3f4131fea3c099ce7875942ca97cf3ad4cf894bd2f8d5c4303",
+      "scripts/design.py": "0c66152bbdaad7b876d82dc739853cf6bcc0324abc013328c119854fbe8675e2",
+      "scripts/first.py": "57581d8d7662a00034ca4ed971715a3a7bcf132f354539aa4974ba5df08a74c3",
+      "scripts/format_dev.py": "f8d8a34424b73bbf44a396ebcebc824e8dbf0ca98a5a3325b4ebe07ac9ad92bd",
+      "scripts/language_dev.py": "137e3960f579000ffa15998d7099247303df1c19d34c6f6d497bb358520e8747",
+      "scripts/make_fixture.py": "98525750a728eec4fe59d305fd63af08ad0ed6ced17bcd3dd9243bc43093fa4d",
+      "scripts/model.py": "996ac0f8b73f32d37530f89df6153051f269d1f4af0ba38cd13df0e60efec8cb",
+      "scripts/probe.py": "0c1f8d80ffd66441f6ce7f4287bddc0fa2bf8680f460fcdbd6b8bdcd1c47692c",
+      "scripts/prompt_dev.py": "b1a91ad408ab7d69c6895225388832e4f1c1220cb7e15e66ee404d892e32f92e",
+      "scripts/size.py": "a86539b0af81888fd9703f43a8e365b5a61162c93707ad9b91a14dcfbe6124b4",
+      "scripts/slice.py": "2af6a79169735a2e033138ed5e8bdc35345620cb4447a8a5d5ae6cf53b89ab65",
+      "scripts/trial.py": "1e026f6755415e3269102723d275edbd1b31072ce78802ef31729cdbf0dd86e8",
+      "scripts/verbs_dev.py": "914a984fed8587513795e38c60e0fa0309948da6f3bb2193343263cb902500a0"
+    },
+    "python": "3.14.7",
+    "utc": "2026-12-16T12:55:44.533+00:00"
+  }
+}

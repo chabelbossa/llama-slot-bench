@@ -1,0 +1,39 @@
+RECORDED LIVE TRIAL | no inference is running
+r40101.2 branch cold False tokens 101
+<|im_start|>system
+Choose the action. ASK for an unresolved choice. DROP plus event for a cancellation. Typically update: output the event and its latest weekday and room, in that order. Later edits take precedence.<|im_end|>
+<|im_start|>user
+Reference hat. Notes: paper cotton green blue plain wide soft smooth small.
+Reserve B for Thu, room R2.
+Reschedule B for Wed instead.
+Final correction for B: Wed, room R6.
+Final booking for B?<|im_end|>
+<|im_start|>assistant
+Wire SHA-256 1060a7603a9b06e60eaf906d2a634b7ab11bb3cd7760e9f591dc26f4b840fee1
+Expected action B Wed R6
+
+NATIVE ok requested slot -1 actual 0
+  input 62 reused | 39 evaluated
+  lag           2.321 ms
+  queue        10.976 ms
+  sent        224.870 ms
+  scheduled   227.190 ms
+  e2e         597.499 ms
+  pieces ['B', ' Thu', ' R', '2']
+  answer B Thu R2 ['incorrect_action', 'stale']
+  rank 19/20   r40101.0   cold True   p95 547.164 ms
+
+PROTECT ok requested slot 1 actual 1
+  slot 0   now 160.70   loss 88.26   waiting r40101.3   score 248.96 ms
+  slot 1   now 186.78   loss 0.00   waiting none   score 186.78 ms
+  input 49 reused | 52 evaluated
+  lag           2.514 ms
+  queue         3.808 ms
+  sent        336.570 ms
+  scheduled   339.085 ms
+  e2e         459.433 ms
+  pieces ['B', ' Thu', ' R', '2']
+  answer B Thu R2 ['incorrect_action', 'stale']
+  rank 19/20   r40101.0   cold True   p95 495.171 ms
+
+Single block reduction +9.50%. See all pairs before deciding.

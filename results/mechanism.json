@@ -1,0 +1,23 @@
+{
+  "arms": {
+    "native": {
+      "cache_n": 14353,
+      "cold_tail": 14,
+      "decode_n": 1839,
+      "n": 280,
+      "peak_tail": 14,
+      "prompt_n": 18786
+    },
+    "protect": {
+      "cache_n": 16403,
+      "cold_tail": 14,
+      "decode_n": 1838,
+      "n": 280,
+      "peak_tail": 14,
+      "prompt_n": 16736
+    }
+  },
+  "cold_rank": 28,
+  "different": 5,
+  "ranks": 28
+}

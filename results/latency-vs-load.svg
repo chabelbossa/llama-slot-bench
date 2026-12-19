@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="720" viewBox="0 0 1140 720" role="img" aria-labelledby="title desc">
+<title id="title">First-token latency by offered load</title><desc id="desc">Matched controls only. Bars show the mean of two run p95s. Vertical marks span the two observations.</desc>
+<style>text{font-family:Arial,Helvetica,sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect width="100%" height="100%" fill="white"/>
+<text x="46.00" y="44.00" font-size="15" font-weight="700" text-anchor="start" fill="#007660">LOCAL INFERENCE     /     MEASURED ON ONE CPU</text>
+<text x="46.00" y="93.00" font-size="31" font-weight="700" text-anchor="start" fill="#102d40">First-token latency by offered load</text>
+<text x="46.00" y="128.00" font-size="18" font-weight="400" text-anchor="start" fill="#496170">Matched controls only. Bars show the mean of two run p95s. Vertical marks span the two observations.</text>
+<text x="95.00" y="184.00" font-size="17" font-weight="700" text-anchor="start" fill="#173347">Arrival to first visible model token (ms)</text>
+<rect x="777" y="168" width="19" height="19" fill="#21599d" rx="2"/>
+<text x="805.00" y="183.00" font-size="17" font-weight="700" text-anchor="start" fill="#173347">Native</text>
+<rect x="930" y="168" width="19" height="19" fill="#007660" rx="2"/>
+<text x="958.00" y="183.00" font-size="17" font-weight="700" text-anchor="start" fill="#173347">Penalty</text>
+<line x1="94" y1="517.0" x2="1090" y2="517.0" stroke="#496170" stroke-width="1"/>
+<text x="82.00" y="522.00" font-size="15" font-weight="400" text-anchor="end" fill="#496170">0</text>
+<line x1="94" y1="457.2" x2="1090" y2="457.2" stroke="#d9e2e5" stroke-width="1"/>
+<text x="82.00" y="462.20" font-size="15" font-weight="400" text-anchor="end" fill="#496170">250</text>
+<line x1="94" y1="397.4" x2="1090" y2="397.4" stroke="#d9e2e5" stroke-width="1"/>
+<text x="82.00" y="402.40" font-size="15" font-weight="400" text-anchor="end" fill="#496170">500</text>
+<line x1="94" y1="337.6" x2="1090" y2="337.6" stroke="#d9e2e5" stroke-width="1"/>
+<text x="82.00" y="342.60" font-size="15" font-weight="400" text-anchor="end" fill="#496170">750</text>
+<line x1="94" y1="277.8" x2="1090" y2="277.8" stroke="#d9e2e5" stroke-width="1"/>
+<text x="82.00" y="282.80" font-size="15" font-weight="400" text-anchor="end" fill="#496170">1000</text>
+<line x1="94" y1="218.0" x2="1090" y2="218.0" stroke="#d9e2e5" stroke-width="1"/>
+<text x="82.00" y="223.00" font-size="15" font-weight="400" text-anchor="end" fill="#496170">1250</text>
+<rect x="139" y="451.1364907352" width="48" height="65.86350926479997" fill="#21599d" rx="2"/>
+<line x1="163" y1="451.536523792" x2="163" y2="450.73645767840003" stroke="#102d40" stroke-width="2"/>
+<line x1="156" y1="451.536523792" x2="170" y2="451.536523792" stroke="#102d40" stroke-width="2"/>
+<line x1="156" y1="450.73645767840003" x2="170" y2="450.73645767840003" stroke="#102d40" stroke-width="2"/>
+<text x="163.00" y="440.74" font-size="16" font-weight="700" text-anchor="middle" fill="#21599d">275</text>
+<rect x="203" y="449.9568497428" width="48" height="67.04315025720001" fill="#007660" rx="2"/>
+<line x1="227" y1="451.79586419279997" x2="227" y2="448.1178352928" stroke="#102d40" stroke-width="2"/>
+<line x1="220" y1="451.79586419279997" x2="234" y2="451.79586419279997" stroke="#102d40" stroke-width="2"/>
+<line x1="220" y1="448.1178352928" x2="234" y2="448.1178352928" stroke="#102d40" stroke-width="2"/>
+<text x="227.00" y="438.12" font-size="16" font-weight="700" text-anchor="middle" fill="#007660">280</text>
+<text x="195.00" y="550.00" font-size="18" font-weight="700" text-anchor="middle" fill="#102d40">Light</text>
+<text x="195.00" y="578.00" font-size="17" font-weight="400" text-anchor="middle" fill="#496170">1.15 req/s</text>
+<text x="195.00" y="604.00" font-size="15" font-weight="400" text-anchor="middle" fill="#496170">12 per run</text>
+<rect x="337" y="342.6271159432" width="48" height="174.3728840568" fill="#21599d" rx="2"/>
+<line x1="361" y1="397.9747566968" x2="361" y2="287.2794751896" stroke="#102d40" stroke-width="2"/>
+<line x1="354" y1="287.2794751896" x2="368" y2="287.2794751896" stroke="#102d40" stroke-width="2"/>
+<line x1="354" y1="397.9747566968" x2="368" y2="397.9747566968" stroke="#102d40" stroke-width="2"/>
+<text x="361.00" y="277.28" font-size="16" font-weight="700" text-anchor="middle" fill="#21599d">729</text>
+<rect x="401" y="344.60191119679996" width="48" height="172.39808880320004" fill="#007660" rx="2"/>
+<line x1="425" y1="396.4519693112" x2="425" y2="292.7518530824" stroke="#102d40" stroke-width="2"/>
+<line x1="418" y1="292.7518530824" x2="432" y2="292.7518530824" stroke="#102d40" stroke-width="2"/>
+<line x1="418" y1="396.4519693112" x2="432" y2="396.4519693112" stroke="#102d40" stroke-width="2"/>
+<text x="425.00" y="282.75" font-size="16" font-weight="700" text-anchor="middle" fill="#007660">721</text>
+<text x="393.00" y="550.00" font-size="18" font-weight="700" text-anchor="middle" fill="#102d40">Cold-heavy</text>
+<text x="393.00" y="578.00" font-size="17" font-weight="400" text-anchor="middle" fill="#496170">2.41 req/s</text>
+<text x="393.00" y="604.00" font-size="15" font-weight="400" text-anchor="middle" fill="#496170">20 per run</text>
+<rect x="535" y="391.44542002320003" width="48" height="125.55457997679997" fill="#21599d" rx="2"/>
+<line x1="559" y1="396.77240904639996" x2="559" y2="386.118431" stroke="#102d40" stroke-width="2"/>
+<line x1="552" y1="386.118431" x2="566" y2="386.118431" stroke="#102d40" stroke-width="2"/>
+<line x1="552" y1="396.77240904639996" x2="566" y2="396.77240904639996" stroke="#102d40" stroke-width="2"/>
+<text x="559.00" y="376.12" font-size="16" font-weight="700" text-anchor="middle" fill="#21599d">525</text>
+<rect x="599" y="398.01080724639996" width="48" height="118.98919275360004" fill="#007660" rx="2"/>
+<line x1="623" y1="398.5549872464" x2="623" y2="397.4666272464" stroke="#102d40" stroke-width="2"/>
+<line x1="616" y1="398.5549872464" x2="630" y2="398.5549872464" stroke="#102d40" stroke-width="2"/>
+<line x1="616" y1="397.4666272464" x2="630" y2="397.4666272464" stroke="#102d40" stroke-width="2"/>
+<text x="623.00" y="387.47" font-size="16" font-weight="700" text-anchor="middle" fill="#007660">497</text>
+<text x="591.00" y="550.00" font-size="18" font-weight="700" text-anchor="middle" fill="#102d40">Burst</text>
+<text x="591.00" y="578.00" font-size="17" font-weight="400" text-anchor="middle" fill="#496170">2.68 req/s</text>
+<text x="591.00" y="604.00" font-size="15" font-weight="400" text-anchor="middle" fill="#496170">20 per run</text>
+<rect x="733" y="374.22337894279997" width="48" height="142.77662105720003" fill="#21599d" rx="2"/>
+<line x1="757" y1="387.8682887928" x2="757" y2="360.5784690928" stroke="#102d40" stroke-width="2"/>
+<line x1="750" y1="360.5784690928" x2="764" y2="360.5784690928" stroke="#102d40" stroke-width="2"/>
+<line x1="750" y1="387.8682887928" x2="764" y2="387.8682887928" stroke="#102d40" stroke-width="2"/>
+<text x="757.00" y="350.58" font-size="16" font-weight="700" text-anchor="middle" fill="#21599d">597</text>
+<rect x="797" y="390.2907766268" width="48" height="126.70922337320002" fill="#007660" rx="2"/>
+<line x1="821" y1="391.6471701536" x2="821" y2="388.9343831" stroke="#102d40" stroke-width="2"/>
+<line x1="814" y1="391.6471701536" x2="828" y2="391.6471701536" stroke="#102d40" stroke-width="2"/>
+<line x1="814" y1="388.9343831" x2="828" y2="388.9343831" stroke="#102d40" stroke-width="2"/>
+<text x="821.00" y="378.93" font-size="16" font-weight="700" text-anchor="middle" fill="#007660">530</text>
+<text x="789.00" y="550.00" font-size="18" font-weight="700" text-anchor="middle" fill="#102d40">Disjoint</text>
+<text x="789.00" y="578.00" font-size="17" font-weight="400" text-anchor="middle" fill="#496170">2.68 req/s</text>
+<text x="789.00" y="604.00" font-size="15" font-weight="400" text-anchor="middle" fill="#496170">12 per run</text>
+<rect x="931" y="316.8882043396" width="48" height="200.1117956604" fill="#21599d" rx="2"/>
+<line x1="955" y1="327.54199999599996" x2="955" y2="306.2344086832" stroke="#102d40" stroke-width="2"/>
+<line x1="948" y1="327.54199999599996" x2="962" y2="327.54199999599996" stroke="#102d40" stroke-width="2"/>
+<line x1="948" y1="306.2344086832" x2="962" y2="306.2344086832" stroke="#102d40" stroke-width="2"/>
+<text x="955.00" y="296.23" font-size="16" font-weight="700" text-anchor="middle" fill="#21599d">837</text>
+<rect x="995" y="300.0488449872" width="48" height="216.95115501279997" fill="#007660" rx="2"/>
+<line x1="1019" y1="330.91775209519994" x2="1019" y2="269.1799378792" stroke="#102d40" stroke-width="2"/>
+<line x1="1012" y1="330.91775209519994" x2="1026" y2="330.91775209519994" stroke="#102d40" stroke-width="2"/>
+<line x1="1012" y1="269.1799378792" x2="1026" y2="269.1799378792" stroke="#102d40" stroke-width="2"/>
+<text x="1019.00" y="259.18" font-size="16" font-weight="700" text-anchor="middle" fill="#007660">907</text>
+<text x="987.00" y="550.00" font-size="18" font-weight="700" text-anchor="middle" fill="#102d40">Sustained</text>
+<text x="987.00" y="578.00" font-size="17" font-weight="400" text-anchor="middle" fill="#496170">3.28 req/s</text>
+<text x="987.00" y="604.00" font-size="15" font-weight="400" text-anchor="middle" fill="#496170">20 per run</text>
+<text x="94.00" y="641.00" font-size="16" font-weight="400" text-anchor="start" fill="#496170">Each group has its own arrival pattern. Equal offered rates can correspond to different reuse opportunities.</text>
+<line x1="46" y1="663" x2="1094" y2="663" stroke="#d9e2e5" stroke-width="1"/>
+<text x="46.00" y="695.00" font-size="15" font-weight="400" text-anchor="start" fill="#496170">Exploratory blocks only. The primary estimate uses all paired burst seeds. For 12 arrivals the empirical p95 equals the maximum.</text>
+</svg>

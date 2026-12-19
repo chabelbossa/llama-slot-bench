@@ -1,0 +1,13 @@
+.venv*/
+.aux/
+.cache/
+__pycache__/
+*.py[cod]
+*.part
+*.gguf
+models/
+runs/
+*.log
+.env*
+.DS_Store
+.ruff_cache/

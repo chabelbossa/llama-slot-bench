@@ -1,0 +1,103 @@
+{
+  "all_flags": {
+    "collateral": 2,
+    "incorrect_action": 985,
+    "missed_clarification": 74,
+    "stale": 903,
+    "unresolved": 74
+  },
+  "by_order": {
+    "AB": -0.03956961512620237,
+    "BA": -0.006689474477592335
+  },
+  "context": {
+    "calls": 624,
+    "tokenize_calls": 3228
+  },
+  "context_record_overflows": [
+    "c5-ledger-prior",
+    "c5-flat-prior",
+    "c7-flat-prior",
+    "c7-ledger-prior",
+    "c11-ledger-prior",
+    "c11-flat-prior",
+    "c16-ledger-prior",
+    "c16-flat-prior",
+    "c18-ledger-prior",
+    "c18-flat-prior",
+    "c21-flat-prior",
+    "c21-ledger-prior",
+    "c22-flat-prior",
+    "c22-ledger-prior",
+    "c24-flat-prior",
+    "c24-ledger-prior",
+    "c26-ledger-prior",
+    "c26-flat-prior",
+    "c33-ledger-prior",
+    "c33-flat-prior",
+    "c41-ledger-prior",
+    "c41-flat-prior",
+    "c42-flat-prior",
+    "c42-ledger-prior"
+  ],
+  "disjoint_longest_prefix_over_earlier_inputs": {
+    "0": 2,
+    "49": 22
+  },
+  "first_nonempty_generated_index": {
+    "1": 1864
+  },
+  "host": {
+    "foreign_peak": 4285.39,
+    "max_rss": 745.531,
+    "max_swap": 3325.812,
+    "min_swap": 3301.812,
+    "pressure_counts": {
+      "1": 504,
+      "2": 4267
+    },
+    "samples_in_trials": 4771,
+    "thermal_alerts": 0
+  },
+  "leave_one_seed_out_range": [
+    -0.032218082735306644,
+    -0.012525939871527076
+  ],
+  "positive_pairs": 6,
+  "primary_flags": {
+    "native": {
+      "collateral": 1,
+      "incorrect_action": 145,
+      "missed_clarification": 14,
+      "stale": 127,
+      "unresolved": 14
+    },
+    "protect": {
+      "collateral": 1,
+      "incorrect_action": 147,
+      "missed_clarification": 14,
+      "stale": 129,
+      "unresolved": 14
+    }
+  },
+  "primary_penalty_choices": {
+    "both_idle": 134,
+    "one_idle": 146,
+    "two_idle_and_two_ready": 134
+  },
+  "primary_penalty_estimate_mae_ms": 160.55668826071428,
+  "primary_penalty_median_absolute_error_ms": 168.59612700000002,
+  "primary_penalty_reuse_delta": {
+    "0": 280
+  },
+  "primary_twin_matches": [],
+  "primary_twin_requests": 112,
+  "ratio_of_means_diagnostic": -0.02072166634373729,
+  "raw_requests": {
+    "cache_off_reuse": 0,
+    "explicit": 1416,
+    "ok": 1864,
+    "unforced": 448
+  },
+  "stale_without_visible_basis": []
+}
